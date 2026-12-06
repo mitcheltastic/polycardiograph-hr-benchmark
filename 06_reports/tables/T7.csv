@@ -1,0 +1,7 @@
+Comparison,Configuration,10-s windows: window MAE,10-s windows: recording MAE,8-s windows: window MAE,8-s windows: recording MAE,Whole-recording model: MAE,p (Wilcoxon)
+Window length & unit (Phase 3a),b660+acc+pcg · ExtraTrees [ibi] (v2),0.8110539231059946,0.7331461150226037,0.7856015019560969,0.7886159067899695,0.9956583168967836,–
+Window length & unit (Phase 3a),b660+acc+pcg · ExtraTrees [quality] (v2),0.8262464732736872,0.7304609462863233,0.8131142748595286,0.788560691166082,0.9944012820512873,–
+Window length & unit (Phase 3a),b660+acc+pcg · ExtraTrees [hr+ibi] (v2),0.8300195654812935,0.75498205363323,0.8303618020380469,0.8224109274054267,1.0641109960552297,–
+Window length & unit (Phase 3a),b660+acc+pcg · ExtraTrees [quality+stat] (v2),0.832477293943296,0.7431238204601447,0.8219016122826959,0.7991110052272395,1.0012718606180215,–
+Window length & unit (Phase 3a),b660+acc+pcg · ExtraTrees [stat] (v2),0.8325048865119176,0.7430967164697033,0.8314774059018095,0.8070928333171956,1.0069176364234103,–
+"Window length (Phase 3b, tuned)",b660+acc+pcg · RandomForest tuned (v3),0.7494042853564792,0.6839831353669329,0.7299589913038893,0.7220276682056288,,0.28 (per-subject recording MAE; 8-s better in 15/32)

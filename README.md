@@ -44,24 +44,35 @@ scripts (`run_phase*.py`) or modules (`python -m src.<module>`). Never put `src/
 .venv\Scripts\python.exe run_phase2.py      &REM features, QA, combination search, figures
 .venv\Scripts\python.exe run_phase3a.py     &REM bench, estimate (guard), v2 features, approaches, channel search, ablation, stats, figures
 .venv\Scripts\python.exe run_phase3b.py     &REM calib, estimate (guard/fallbacks), v3, gated, tuned models, nested headline, stats, consolidation
+.venv\Scripts\python.exe run_phase4.py      &REM paper tables, dashboard, headless dashboard check
 ```
 
 Each step can be run on its own, e.g. `run_phase1.py snr qc`. Outputs in `02_data/`, `03_features/`,
 the prediction folders and `logs/` are regenerable and git-ignored.
+
+## Results dashboard
+
+Open **`07_dashboard/index.html`** in any modern browser (double-click). It is one self-contained file (~6 MB): data and
+plotly.js are embedded, so no internet or server is needed. Tabs: Overview, Explore all runs (filterable, sortable table
+of all 1752 runs), Sensors, Models, Subjects, Agreement, Methods & glossary. Every number carries a badge:
+*Unbiased (nested)*, *Optimistic (design chosen on same data)* or *Reference (with ECG)*. Regenerate it with
+`run_phase4.py`. The plain-language summary is `06_reports/RESULTS_SUMMARY.md`; paper tables are in
+`05_results/tables/paper_tables.xlsx`.
 
 ## Folder map
 
 | Path | Content |
 |---|---|
 | `src/` | Reusable code: `config` (paths from `.env`, constants, channel identity), `io`, `dsp`, `rpeaks`, `snr`, `qc`, `windows`, `splits`, `metrics` (single source of truth), `baselines`, `features` (v1/v2), `experiments` (Phase 2), `engine` (channel-level configs, residual/ensemble/nested stacking, cost model), `phase3a`, `stats`, `fusion_v3` (quality-aware fusion), `tuning` (search spaces, nested workers), `phase3b`, `stats3b`, `consolidate` |
-| `run_phase1.py` ... `run_phase3b.py` | Pipelines in run order |
+| `run_phase1.py` ... `run_phase4.py` | Pipelines in run order |
 | `00_admin/` | `requirements.txt`, `feature_dictionary.csv` |
 | `01_inspection/` | Initial repository and data inspection (report and script) |
 | `02_data/` | *(ignored)* clean demographics, R peaks, quality flags, label tables, `splits.json` |
 | `03_features/` | *(parquet ignored)* per-window and per-recording feature tables |
 | `04_experiments/` | *(ignored)* run registry and out-of-fold predictions |
 | `05_results/tables/`, `05_results/figures/` | Result tables and figures |
-| `06_reports/` | Phase reports |
+| `06_reports/` | Phase reports, `RESULTS_SUMMARY.md`, `tables/` (T1–T7 as CSV/Markdown) |
+| `07_dashboard/` | `index.html` (self-contained interactive dashboard) and `screenshots/` |
 
 ## Phase status
 
@@ -72,7 +83,7 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 | 2 | Per-window features (323), sensor-level combination search (15 subsets × ctx × 17 methods, LOSO) | ✅ `06_reports/PHASE2_REPORT.md` |
 | 3a | Feature v2, residual/ensemble/stacking, channel-level search (63 + 960 subsets), family ablation, statistics | ✅ `06_reports/PHASE3A_REPORT.md` |
 | 3b | Feature v3, gated Huber/ET, fully nested headline (track A), 12 tuned models (track B), consolidation | ✅ `06_reports/PHASE3B_REPORT.md` |
-| 4 | Dashboard on `all_runs.csv`, `per_subject_all.csv`, `headline.json` | ⏳ planned |
+| 4 | Interactive offline dashboard, paper tables (T1–T7), plain-language results summary | ✅ `07_dashboard/index.html`, `05_results/tables/paper_tables.xlsx`, `06_reports/RESULTS_SUMMARY.md` |
 
 ## Key Phase 1 findings
 
