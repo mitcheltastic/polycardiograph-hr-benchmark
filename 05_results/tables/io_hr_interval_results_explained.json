@@ -1,0 +1,14 @@
+{
+  "n_files": 339,
+  "n_per_record_files": 338,
+  "per_record_match_demographics": true,
+  "missing_records": [],
+  "extra_records": [],
+  "other_files": [
+    "hr_interval_all_records.csv"
+  ],
+  "hr_interval_all_records.csv_identical_to_hr_analysis_results_copy": true,
+  "hr_interval_all_records.csv_rows": 17517,
+  "hr_interval_all_records.csv_n_records": 338,
+  "sum_rows_per_record_files": 17517
+}

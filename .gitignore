@@ -1,0 +1,21 @@
+# environment / secrets
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data and large artefacts (regenerable; raw data comes from PhysioNet)
+02_data/
+03_features/*.parquet
+04_experiments/**/predictions/
+04_experiments/*.parquet
+05_results/models/
+logs/
+*.pdf
+*.joblib
+*.pkl
+*.parquet
+
+# kept on purpose: src/, run_*.py, 00_admin/, 01_inspection/ (md, py, small csv),
+# 05_results/tables/, 05_results/figures/, 06_reports/
