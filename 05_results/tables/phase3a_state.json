@@ -1,0 +1,27 @@
+{
+  "n_jobs": 12,
+  "cost_a": {
+    "ExtraTrees": 2.345164631182074e-05,
+    "LightGBM": 7.004280201927941e-06,
+    "Huber": 1.7037263985893996e-05,
+    "Ridge": 1.2698708897077054e-07
+  },
+  "engine_repro_diff": 0.0,
+  "estimate_total_h": 0.6469341457681592,
+  "feature_version": "p2-v2",
+  "v2_decision": {
+    "mean_mae_v1": 1.1293230329170483,
+    "mean_mae_v2": 0.9879823968276754,
+    "rule": "keep v2 if mean MAE over the 3 configs <= v1 + 0.005",
+    "kept_v2": true
+  },
+  "best_free_channels": "ppg_bra660+acc_z+pcg",
+  "best_free_method": "ExtraTrees",
+  "top5_free": [
+    "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [ibi]",
+    "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [quality]",
+    "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [hr+ibi]",
+    "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [quality+stat]",
+    "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [stat]"
+  ]
+}

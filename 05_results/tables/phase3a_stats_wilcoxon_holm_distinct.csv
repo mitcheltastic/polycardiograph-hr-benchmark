@@ -1,0 +1,10 @@
+best,other,median_diff,mean_rank_other,W,p_raw,p_holm,significant_0.05
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_bra660+acc_z+pcg · ExtraTrees,0.014595206442176684,4.75,238.0,0.637883335351944,1.0,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_bra880+acc_z+pcg · ExtraTrees,-0.002072370172790272,4.6875,237.0,0.6247301651164889,1.0,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_car660+ppg_bra660+ppg_bra880+acc_z+pcg · ExtraTrees,0.002177758864722601,4.59375,228.0,0.5119121475145221,1.0,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_car660+acc_z+pcg · Huber,0.09100554661566496,6.5625,206.0,0.28651781333610415,1.0,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_car660+ppg_bra660+acc_z+pcg · ExtraTrees,0.003479193088160887,4.6875,258.0,0.91921989293769,1.0,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z+pcg · ExtraTrees,0.007472347407267904,5.03125,170.0,0.08032503305003047,0.6426002644002438,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,0.017378299273036524,5.65625,170.0,0.08032503305003047,0.6426002644002438,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_bra880+acc_z+pcg · Huber,0.07008579526981656,7.09375,171.0,0.0837108832783997,0.6426002644002438,False
+v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees,v2 ppg_bra660+acc_z+pcg · Huber,0.07981215845533235,7.46875,150.0,0.03248823946341872,0.2923941551707685,False

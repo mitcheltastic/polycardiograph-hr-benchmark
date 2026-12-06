@@ -1,0 +1,5 @@
+a,b,median_subject_mae_a,median_subject_mae_b,subjects_a_better,W,p_raw,p_holm
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v1 ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z · ExtraTrees,0.6280021141742894,0.8160530549142939,27,45.0,7.71600753068924e-06,3.086403012275696e-05
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],P2 PPG · nml_best_single,0.6280021141742894,1.214229395505479,29,48.0,1.1194031685590744e-05,3.358209505677223e-05
+v2 ppg_bra660+acc_z+pcg · ExtraTrees,v1 ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z · ExtraTrees,0.6364440573540664,0.8160530549142939,26,72.0,0.00014727748930454254,0.0002945549786090851
+v1 ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z · ExtraTrees,P2 PPG · nml_best_single,0.8160530549142939,1.214229395505479,26,84.0,0.00043344777077436447,0.00043344777077436447

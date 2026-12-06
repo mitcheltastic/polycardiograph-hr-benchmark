@@ -1,0 +1,23 @@
+{
+  "set": "distinct",
+  "k": 10,
+  "N_subjects": 32,
+  "chi2": 40.34318181818185,
+  "p": 6.58421659519133e-06,
+  "nemenyi_cd": 2.3948714300911162,
+  "q_0.05": 3.164,
+  "mean_ranks": {
+    "v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees": 4.469,
+    "v2 ppg_car660+ppg_bra660+ppg_bra880+acc_z+pcg · ExtraTrees": 4.594,
+    "v2 ppg_bra880+acc_z+pcg · ExtraTrees": 4.688,
+    "v2 ppg_car660+ppg_bra660+acc_z+pcg · ExtraTrees": 4.688,
+    "v2 ppg_bra660+acc_z+pcg · ExtraTrees": 4.75,
+    "v2 ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z+pcg · ExtraTrees": 5.031,
+    "v2 ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees": 5.656,
+    "v2 ppg_car660+acc_z+pcg · Huber": 6.562,
+    "v2 ppg_bra880+acc_z+pcg · Huber": 7.094,
+    "v2 ppg_bra660+acc_z+pcg · Huber": 7.469
+  },
+  "best_by_rank": "v2 ppg_car660+ppg_car880+ppg_bra660+acc_z+pcg · ExtraTrees",
+  "n_sig_vs_best": 0
+}

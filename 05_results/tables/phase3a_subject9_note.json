@@ -1,0 +1,15 @@
+{
+  "best_config": "v2 ppg_bra660+acc_z+pcg \u00b7 ExtraTrees [ibi]",
+  "n_windows": 55,
+  "mae_subject9": 4.184630030586584,
+  "mae_B": 3.8916390755463444,
+  "mae_A": 4.294501638726674,
+  "n_B": 15,
+  "n_A": 40,
+  "hr_range": [
+    67.87330316742081,
+    145.27845036319613
+  ],
+  "phase1_flags_any": 1,
+  "n_records": 11
+}

@@ -42,7 +42,8 @@ FEATURE_VERSION = "p2-v1"
 CFG = "win10s5"
 SENSORS = ["ecg", "ppg", "acc", "pcg"]
 SENSOR_CHANNELS = {"ecg": C.ECG_CHANNELS, "ppg": C.PPG_CHANNELS, "acc": ["acc_z"], "pcg": ["pcg"]}
-HR_CANDS = ["welch_hr", "harmsum_hr", "acf_hr", "peakcount_hr"]
+HR_CANDS = ["welch_hr", "harmsum_hr", "acf_hr", "peakcount_hr"]          # v1 names (Phase 2)
+ALL_CANDS = ["welch_hr", "harmsum_hr", "harmprod_hr", "acf_hr", "peakcount_hr"]  # v1 or v2, discovered
 MODEL_EXCLUDE = ["__perfusion_index"]      # DC removed at source -> degenerate (max ~1.9e4); kept in files only
 EXP_DIR = C.EXPERIMENTS
 PRED_DIR = EXP_DIR / "predictions"
@@ -118,13 +119,22 @@ def channels_of(combo) -> list[str]:
     return [ch for s in combo for ch in SENSOR_CHANNELS[s]]
 
 
+def cands_present(D: pd.DataFrame, chs) -> list[str]:
+    return [k for k in ALL_CANDS if all(f"{c}__hr__{k}" in D.columns for c in chs)]
+
+
 def fusion_features(D: pd.DataFrame, combo) -> pd.DataFrame:
     """Row-wise (no fitting) fusion of HR candidates across the combination's channels only."""
-    chs = channels_of(combo)
+    return fusion_from_channels(D, channels_of(combo))
+
+
+def fusion_from_channels(D: pd.DataFrame, chs) -> pd.DataFrame:
+    chs = list(chs)
     W = D[[f"{c}__quality__spec_conc" for c in chs]].to_numpy(float)
     out = {}
     allv = []
-    for k in HR_CANDS:
+    cands = cands_present(D, chs)
+    for k in cands:
         V = D[[f"{c}__hr__{k}" for c in chs]].to_numpy(float)
         allv.append(V)
         with warnings.catch_warnings():
@@ -138,7 +148,7 @@ def fusion_features(D: pd.DataFrame, combo) -> pd.DataFrame:
             out[f"fus__{k}__qwmean"] = np.nansum(np.where(m, V * W, 0), axis=1) / np.where(
                 m, W, 0).sum(axis=1).clip(1e-12)
     A = np.concatenate(allv, axis=1)
-    WA = np.tile(W, len(HR_CANDS))
+    WA = np.tile(W, len(cands))
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", RuntimeWarning)
         out["fus__all__median"] = np.nanmedian(A, axis=1)
@@ -162,9 +172,9 @@ def run_id(cfg: dict) -> str:
     return hashlib.sha1(json.dumps(cfg, sort_keys=True).encode()).hexdigest()[:12]
 
 
-def folds_of(splits: dict, scheme: str, D: pd.DataFrame) -> list[np.ndarray]:
-    """Fold index (int) per row; test subjects from splits.json (window_win10s5 level)."""
-    fl = splits["levels"][f"window_{CFG}"][scheme]
+def folds_of(splits: dict, scheme: str, D: pd.DataFrame, level: str | None = None) -> np.ndarray:
+    """Fold index (int) per row; test subjects from splits.json (default: window_win10s5 level)."""
+    fl = splits["levels"][level or f"window_{CFG}"][scheme]
     fold = np.full(len(D), -1)
     for f in fl:
         fold[D.subject.isin(f["test_subjects"]).to_numpy()] = f["fold"]

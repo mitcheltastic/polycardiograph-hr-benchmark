@@ -42,6 +42,7 @@ scripts (`run_phase*.py`) or modules (`python -m src.<module>`). Never put `src/
 ```bat
 .venv\Scripts\python.exe run_phase1.py      &REM io, rpeaks, snr, qc, windows, splits, baselines (~1.5 min)
 .venv\Scripts\python.exe run_phase2.py      &REM features, QA, combination search, figures
+.venv\Scripts\python.exe run_phase3a.py     &REM bench, estimate (guard), v2 features, approaches, channel search, ablation, stats, figures
 ```
 
 Each step can be run on its own, e.g. `run_phase1.py snr qc`. Outputs in `02_data/`, `03_features/`,
@@ -51,8 +52,8 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 
 | Path | Content |
 |---|---|
-| `src/` | Reusable code: `config` (paths from `.env`, constants, channel identity), `io`, `dsp`, `rpeaks`, `snr`, `qc`, `windows`, `splits`, `metrics` (single source of truth), `baselines`, `features`, `experiments` |
-| `run_phase1.py`, `run_phase2.py` | Pipelines in run order |
+| `src/` | Reusable code: `config` (paths from `.env`, constants, channel identity), `io`, `dsp`, `rpeaks`, `snr`, `qc`, `windows`, `splits`, `metrics` (single source of truth), `baselines`, `features` (v1/v2), `experiments` (Phase 2), `engine` (channel-level configs, residual/ensemble/nested stacking, cost model), `phase3a`, `stats` |
+| `run_phase1.py`, `run_phase2.py`, `run_phase3a.py` | Pipelines in run order |
 | `00_admin/` | `requirements.txt`, `feature_dictionary.csv` |
 | `01_inspection/` | Initial repository and data inspection (report and script) |
 | `02_data/` | *(ignored)* clean demographics, R peaks, quality flags, label tables, `splits.json` |
@@ -68,7 +69,8 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 | 0 | Repository inspection | ✅ `01_inspection/INSPECTION_REPORT.md` |
 | 1 | Environment, loader, label reproduction, SNR / PPG identity, windows, QC, CV splits, baselines | ✅ `06_reports/PHASE1_REPORT.md` |
 | 2 | Per-window features (323), sensor-level combination search (15 subsets × ctx × 17 methods, LOSO) | ✅ `06_reports/PHASE2_REPORT.md` |
-| 3 | Hyper-parameter tuning, channel-level selection, statistics | ⏳ planned |
+| 3a | Feature v2, residual/ensemble/stacking, channel-level search (63 + 960 subsets), family ablation, statistics | ✅ `06_reports/PHASE3A_REPORT.md` |
+| 3b | Nested hyper-parameter tuning, sensor-specific features (v3), final unbiased estimate | ⏳ planned |
 
 ## Key Phase 1 findings
 
@@ -92,3 +94,13 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 - **Best with ECG:** ECG+ACC+PCG, RandomForest, MAE 0.60 / RMSE 1.50. With ECG the task is near-trivial (the label is ECG-derived).
 - ExtraTrees and RandomForest win all 30 combination × context settings. The context block (B/A status, age, sex, BMI) has no measurable effect.
 - The errors that remain are concentrated at rest (≤ 90 bpm, where ML shrinks toward the mean), above 150 bpm, and in one subject (9).
+
+## Key Phase 3a findings (LOSO, 10-s windows, feature v2)
+
+- **New best ECG-free: brachial-660 PPG + SCG (ACC) + PCG, ExtraTrees**, window MAE **0.86 bpm** [95% CI 0.62–1.20] /
+  RMSE **2.31** (recording level 0.79 / 1.87). That is −23% MAE vs Phase 2, significant per subject
+  (Wilcoxon-Holm p = 3 × 10⁻⁴, better in 26/32 subjects). It now also beats the no-ML reference at rest (≤ 90 bpm: 1.43 vs 1.72).
+- Feature v2 (highest-peak ACF, harmonic product spectrum) fixed the ECG/PCG/SCG HR candidates but breaks PPG ACF.
+- Channel marginal contributions (ECG-free): PCG −0.64, ACC −0.51, b660 −0.36 bpm; the 880 nm PPG channels slightly hurt.
+- Residual learning, mean ensembling and nested stacking did not beat plain ExtraTrees. ExtraTrees configurations with
+  PCG + ACC + any PPG form a statistical tie group. Subject 9's errors come from a failing PCG (SNR 1.2 dB).

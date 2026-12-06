@@ -36,6 +36,8 @@ WELCH_SEG_S = 8.0
 PEAK_DIST_S = 0.28              # max 214 bpm
 ACF_LAG_S = (0.28, 1.5)
 CONC_HALF_BW = 0.1              # Hz, spectral concentration half-width
+ACF_MIN_HEIGHT_V2 = 0.3
+VERSIONS = {"v1": "p2-v1", "v2": "p2-v2"}   # feature-file suffix -> registry feature version
 ENV_BANDS = {"pcg": (25.0, 150.0), "acc_z": (10.0, 40.0)}
 # broadband "clean" signal per sensor: (fs, low, high) and relative band-power edges
 CLEAN = {"ecg": (250, 0.5, None), "ppg": (100, 0.5, 8.0), "pcg": (1000, 25.0, 400.0), "acc": (250, 1.0, 40.0)}
@@ -128,7 +130,7 @@ def _band_power(f, P, lo, hi):
     return float(np.trapezoid(P[m], f[m])) if m.sum() > 1 else 0.0
 
 
-def hr_family(s: dict) -> tuple[dict, dict]:
+def hr_family(s: dict, version: str = "v1") -> tuple[dict, dict]:
     f, P = _psd(s["hrband"], FS_HR)
     band = (f >= HR_LO) & (f <= HR_HI)
     fb, Pb = f[band], P[band]
@@ -147,11 +149,14 @@ def hr_family(s: dict) -> tuple[dict, dict]:
         else:
             out[f"peak{k + 1}_hr"] = np.nan
             out[f"peak{k + 1}_relpow"] = np.nan
-    # harmonic sum on the broadband PSD
     f2, P2 = _psd(s["broad"], FS_HR)
     grid = f2[(f2 >= HR_LO) & (f2 <= HR_HI)]
-    hs = sum(np.interp(h * grid, f2, P2) for h in (1, 2, 3))
-    out["harmsum_hr"] = 60 * grid[np.argmax(hs)]
+    if version == "v1":                 # harmonic SUM on the broadband PSD
+        hs = sum(np.interp(h * grid, f2, P2) for h in (1, 2, 3))
+        out["harmsum_hr"] = 60 * grid[np.argmax(hs)]
+    else:                               # v2: harmonic PRODUCT spectrum (log domain), f in 0.7-3.5 Hz
+        lp = sum(np.log(np.interp(h * grid, f2, P2) + 1e-30) for h in (1, 2, 3))
+        out["harmprod_hr"] = 60 * grid[np.argmax(lp)]
     # autocorrelation of the HR-band signal
     x = s["hrband"] - s["hrband"].mean()
     n = len(x)
@@ -159,14 +164,24 @@ def hr_family(s: dict) -> tuple[dict, dict]:
     acf = acf / (acf[0] + 1e-30)
     a, b = int(ACF_LAG_S[0] * FS_HR), min(int(ACF_LAG_S[1] * FS_HR), n - 1)
     seg = acf[a:b + 1]
-    pk, _ = ss.find_peaks(seg, prominence=0.05)
-    if len(pk):
-        lag = a + pk[0]
-        out["acf_hr"] = 60 * FS_HR / lag
-        aux["acf_height"] = float(acf[lag])
-    else:
-        out["acf_hr"] = np.nan
-        aux["acf_height"] = np.nan
+    if version == "v1":                 # first ACF peak with prominence >= 0.05
+        pk, _ = ss.find_peaks(seg, prominence=0.05)
+        if len(pk):
+            lag = a + pk[0]
+            out["acf_hr"] = 60 * FS_HR / lag
+            aux["acf_height"] = float(acf[lag])
+        else:
+            out["acf_hr"] = np.nan
+            aux["acf_height"] = np.nan
+    else:                               # v2: HIGHEST local ACF peak in range, accepted if height >= 0.3
+        pk, _ = ss.find_peaks(seg)
+        if len(pk):
+            j = pk[np.argmax(seg[pk])]
+            aux["acf_height"] = float(seg[j])
+            out["acf_hr"] = 60 * FS_HR / (a + j) if seg[j] >= ACF_MIN_HEIGHT_V2 else np.nan
+        else:
+            out["acf_hr"] = np.nan
+            aux["acf_height"] = np.nan
     # peak counting on the pulse signal
     p = s["pulse"]
     pks, _ = ss.find_peaks(p, distance=int(PEAK_DIST_S * FS_HR), prominence=0.3 * np.std(p))
@@ -222,22 +237,22 @@ def ibi_family(aux: dict) -> dict:
             "n_peaks": float(aux["n_peaks"])}
 
 
-def channel_features(seg: np.ndarray, channel: str) -> dict[str, float]:
+def channel_features(seg: np.ndarray, channel: str, version: str = "v1") -> dict[str, float]:
     """All features of ONE channel from ONE unit's samples (1-D array only)."""
     assert isinstance(seg, np.ndarray) and seg.ndim == 1, "channel_features takes a single 1-D segment"
     sensor = C.SENSOR_OF[channel]
     s = channel_signals(seg, channel)
-    hr, aux = hr_family(s)
+    hr, aux = hr_family(s, version)
     fam = {"hr": hr, "quality": quality_family(s, aux, sensor), "stat": stat_family(s, sensor), "ibi": ibi_family(aux)}
     return {f"{channel}__{fm}__{k}": v for fm, d in fam.items() for k, v in d.items()}
 
 
-def unit_features(signals: dict[str, np.ndarray], start: int, end: int) -> dict[str, float]:
+def unit_features(signals: dict[str, np.ndarray], start: int, end: int, version: str = "v1") -> dict[str, float]:
     row = {}
     for ch in C.ALL_CHANNELS:
         seg = signals[ch][start:end].copy()
         assert len(seg) == end - start
-        row.update(channel_features(seg, ch))
+        row.update(channel_features(seg, ch, version))
     return row
 
 
@@ -262,12 +277,12 @@ def build_units() -> dict[str, pd.DataFrame]:
     return units
 
 
-def _record_worker(record_id: str, jobs: list[tuple[str, str, int, int]]) -> list[dict]:
+def _record_worker(record_id: str, jobs: list[tuple[str, str, int, int]], version: str = "v1") -> list[dict]:
     assert "src.rpeaks" not in sys.modules, "feature workers must not import the R-peak label pipeline"
     sig, _ = sio.load_record(record_id)
     rows = []
     for cfg, uid, s, e in jobs:
-        rows.append({"config": cfg, "unit_id": uid, **unit_features(sig, s, e)})
+        rows.append({"config": cfg, "unit_id": uid, **unit_features(sig, s, e, version)})
     return rows
 
 
@@ -278,9 +293,9 @@ def context_block() -> pd.DataFrame:
                          "ctx__bmi": d["bmi"].astype(float)})
 
 
-def leakage_selftest(record_id: str = "10_18-12-33", start: int = 5000, end: int = 15000) -> None:
+def leakage_selftest(record_id: str = "10_18-12-33", start: int = 5000, end: int = 15000, version: str = "v1") -> None:
     sig, _ = sio.load_record(record_id)
-    base = unit_features(sig, start, end)
+    base = unit_features(sig, start, end, version)
     rng = np.random.default_rng(C.RANDOM_SEED)
     for target in ["ppg_bra660", "ecg_II", "acc_z"]:
         pert = {k: v.copy() for k, v in sig.items()}
@@ -289,7 +304,7 @@ def leakage_selftest(record_id: str = "10_18-12-33", start: int = 5000, end: int
                 pert[k] = rng.normal(size=len(pert[k]))
         pert[target][:start] = rng.normal(size=start) * 1e3      # and target outside the window
         pert[target][end:] = rng.normal(size=len(pert[target]) - end) * 1e3
-        new = unit_features(pert, start, end)
+        new = unit_features(pert, start, end, version)
         keys = [k for k in base if k.startswith(target + "__")]
         for k in keys:
             a, b = base[k], new[k]
@@ -297,7 +312,7 @@ def leakage_selftest(record_id: str = "10_18-12-33", start: int = 5000, end: int
     log.info("leakage self-test passed (other channels + out-of-window samples have no effect)")
 
 
-def extract_all(n_jobs: int = C.N_JOBS) -> dict[str, pd.DataFrame]:
+def extract_all(n_jobs: int = C.N_JOBS, version: str = "v1") -> dict[str, pd.DataFrame]:
     units = build_units()
     jobs_by_rec: dict[str, list] = {}
     for cfg, U in units.items():
@@ -306,7 +321,7 @@ def extract_all(n_jobs: int = C.N_JOBS) -> dict[str, pd.DataFrame]:
     t0 = time.time()
     par = Parallel(n_jobs=n_jobs, return_as="generator_unordered")
     rows = []
-    for res in tqdm(par(delayed(_record_worker)(rid, jobs) for rid, jobs in jobs_by_rec.items()),
+    for res in tqdm(par(delayed(_record_worker)(rid, jobs, version) for rid, jobs in jobs_by_rec.items()),
                     total=len(jobs_by_rec), desc="features (records)", file=sys.stdout, mininterval=5):
         rows.extend(res)
     log.info("feature extraction: %d units in %.1fs", len(rows), time.time() - t0)
@@ -331,8 +346,9 @@ _DESC = {
     "peak1_relpow": ("power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power", "ratio"),
     "peak2_relpow": ("power within +-0.1 Hz of peak 2 / band power", "ratio"),
     "peak3_relpow": ("power within +-0.1 Hz of peak 3 / band power", "ratio"),
-    "harmsum_hr": ("argmax of P(f)+P(2f)+P(3f), f in 0.7-3.5 Hz, broadband PSD", "bpm"),
-    "acf_hr": ("first autocorrelation peak, lag 0.28-1.5 s, HR-band signal", "bpm"),
+    "harmsum_hr": ("v1: argmax of P(f)+P(2f)+P(3f), f in 0.7-3.5 Hz, broadband PSD", "bpm"),
+    "harmprod_hr": ("v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD", "bpm"),
+    "acf_hr": ("v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal", "bpm"),
     "peakcount_hr": ("60 / median inter-peak interval of the pulse signal", "bpm"),
     "spec_conc": ("spectral concentration: power within +-0.1 Hz of Welch peak / band power", "ratio"),
     "acf_height": ("normalised autocorrelation at the acf_hr lag", "unitless"),
@@ -379,17 +395,21 @@ def feature_columns(df: pd.DataFrame) -> list[str]:
     return [c for c in df.columns if "__" in c and not c.startswith("ctx__")]
 
 
-def main() -> None:
-    leakage_selftest()
-    tabs = extract_all()
+def feature_path(cfg: str, version: str = "v1"):
+    return C.FEATURES / (f"features_{cfg}.parquet" if version == "v1" else f"features_{cfg}_{version}.parquet")
+
+
+def main(version: str = "v1") -> None:
+    leakage_selftest(version=version)
+    tabs = extract_all(version=version)
     C.FEATURES.mkdir(parents=True, exist_ok=True)
     for cfg, T in tabs.items():
-        T.to_parquet(C.FEATURES / f"features_{cfg}.parquet", index=False)
-        log.info("features_%s: %s", cfg, T.shape)
+        T.to_parquet(feature_path(cfg, version), index=False)
+        log.info("features_%s (%s): %s", cfg, version, T.shape)
     cols = [c for c in tabs["win10s5"].columns if "__" in c]
     D = feature_dictionary(cols)
-    D.to_csv(C.ADMIN / "feature_dictionary.csv", index=False)
-    log.info("feature dictionary: %d features", len(D))
+    D.to_csv(C.ADMIN / ("feature_dictionary.csv" if version == "v1" else f"feature_dictionary_{version}.csv"), index=False)
+    log.info("feature dictionary (%s): %d features", version, len(D))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+best,other,median_diff,mean_rank_other,W,p_raw,p_holm,significant_0.05
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [quality],0.013079835927139405,6.28125,159.0,0.04976938618347049,0.3981550894677639,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [hr+ibi],0.015175776835077842,5.125,194.0,0.19655908923596144,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [quality+stat],0.012806335934056196,5.78125,215.0,0.3694013226777315,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [stat],0.012590829906643397,5.90625,213.0,0.3498368663713336,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [hr],0.007629610328980657,6.0625,208.0,0.30378718534484506,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [hr+quality+ibi],0.007098829841504367,4.9375,219.0,0.4104635491967201,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [hr+quality],0.005584163246450169,5.53125,231.0,0.5483431480824947,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [stat+ibi],0.008656468413848956,5.46875,201.0,0.24621350597590208,1.0,False
+v2 ppg_bra660+acc_z+pcg · ExtraTrees [ibi],v2 ppg_bra660+acc_z+pcg · ExtraTrees [quality+ibi],0.009471565064832155,5.46875,152.0,0.03581887949258089,0.322369915433228,False
