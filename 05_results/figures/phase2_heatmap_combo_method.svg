@@ -1,0 +1,1316 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="857.202975pt" height="438.206437pt" viewBox="0 0 857.202975 438.206437" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T11:33:10.646675</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 438.206437 
+L 857.202975 438.206437 
+L 857.202975 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 119.22235 380.159437 
+L 792.30985 380.159437 
+L 792.30985 25.343437 
+L 119.22235 25.343437 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p6cb7bc3a8d)">
+    <image xlink:href="data:image/png;base64,
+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" id="imageca93fce31e" transform="scale(1 -1) translate(0 -354.96)" x="119.16" y="-25.286437" width="673.2" height="354.96"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 554.749555 25.343437 
+L 594.342938 25.343437 
+L 594.342938 48.997837 
+L 554.749555 48.997837 
+L 554.749555 25.343437 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 554.749555 48.997837 
+L 594.342938 48.997837 
+L 594.342938 72.652237 
+L 554.749555 72.652237 
+L 554.749555 48.997837 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 554.749555 72.652237 
+L 594.342938 72.652237 
+L 594.342938 96.306637 
+L 554.749555 96.306637 
+L 554.749555 72.652237 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 554.749555 96.306637 
+L 594.342938 96.306637 
+L 594.342938 119.961037 
+L 554.749555 119.961037 
+L 554.749555 96.306637 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 554.749555 119.961037 
+L 594.342938 119.961037 
+L 594.342938 143.615437 
+L 554.749555 143.615437 
+L 554.749555 119.961037 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 554.749555 143.615437 
+L 594.342938 143.615437 
+L 594.342938 167.269837 
+L 554.749555 167.269837 
+L 554.749555 143.615437 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 554.749555 167.269837 
+L 594.342938 167.269837 
+L 594.342938 190.924237 
+L 554.749555 190.924237 
+L 554.749555 167.269837 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 515.156173 190.924237 
+L 554.749555 190.924237 
+L 554.749555 214.578637 
+L 515.156173 214.578637 
+L 515.156173 190.924237 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 515.156173 214.578637 
+L 554.749555 214.578637 
+L 554.749555 238.233037 
+L 515.156173 238.233037 
+L 515.156173 214.578637 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 515.156173 238.233037 
+L 554.749555 238.233037 
+L 554.749555 261.887437 
+L 515.156173 261.887437 
+L 515.156173 238.233037 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 515.156173 261.887437 
+L 554.749555 261.887437 
+L 554.749555 285.541837 
+L 515.156173 285.541837 
+L 515.156173 261.887437 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 515.156173 285.541837 
+L 554.749555 285.541837 
+L 554.749555 309.196237 
+L 515.156173 309.196237 
+L 515.156173 285.541837 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 554.749555 309.196237 
+L 594.342938 309.196237 
+L 594.342938 332.850637 
+L 554.749555 332.850637 
+L 554.749555 309.196237 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 515.156173 332.850637 
+L 554.749555 332.850637 
+L 554.749555 356.505037 
+L 515.156173 356.505037 
+L 515.156173 332.850637 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 515.156173 356.505037 
+L 554.749555 356.505037 
+L 554.749555 380.159437 
+L 515.156173 380.159437 
+L 515.156173 356.505037 
+z
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(96.801306 422.20447) rotate(-45)">No-ML best</text>
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(120.642793 412.135988) rotate(-45)">single</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(150.223501 408.455704) rotate(-45)">No-ML</text>
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(155.916761 416.535449) rotate(-45)">median</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(189.658655 408.455704) rotate(-45)">No-ML</text>
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(183.947497 427.939866) rotate(-45)">q-weighted</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(234.193864 410.400379) rotate(-45)">Dummy</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(279.723629 404.542179) rotate(-45)">Ridge</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(320.282668 403.656569) rotate(-45)">Lasso</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(347.657245 415.953557) rotate(-45)">ElasticNet</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(397.430976 405.773208) rotate(-45)">Huber</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(443.286894 399.43249) rotate(-45)">SVR</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(480.806023 401.506744) rotate(-45)">KNN</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(492.774843 429.209489) rotate(-45)">RandomForest</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(545.108079 416.391452) rotate(-45)">ExtraTrees</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(593.868549 407.242885) rotate(-45)">HistGB</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(628.3817 412.304596) rotate(-45)">XGBoost</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(664.05615 416.143481) rotate(-45)">LightGBM</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(706.281752 413.591309) rotate(-45)">CatBoost</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #666666" transform="translate(758.899378 400.567065) rotate(-45)">MLP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="40.446761" transform="rotate(-0 115.72235 40.446761)">ACC</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="64.101161" transform="rotate(-0 115.72235 64.101161)">PCG</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_20"/>
+     <g id="text_20">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="87.755561" transform="rotate(-0 115.72235 87.755561)">PPG</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21"/>
+     <g id="text_21">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="111.409961" transform="rotate(-0 115.72235 111.409961)">ACC+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_22"/>
+     <g id="text_22">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="135.064361" transform="rotate(-0 115.72235 135.064361)">PPG+ACC</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_23"/>
+     <g id="text_23">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="158.718761" transform="rotate(-0 115.72235 158.718761)">PPG+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_24"/>
+     <g id="text_24">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="182.373161" transform="rotate(-0 115.72235 182.373161)">PPG+ACC+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_25"/>
+     <g id="text_25">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="206.027561" transform="rotate(-0 115.72235 206.027561)">ECG</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_26"/>
+     <g id="text_26">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="229.681961" transform="rotate(-0 115.72235 229.681961)">ECG+ACC</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_27"/>
+     <g id="text_27">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="253.336361" transform="rotate(-0 115.72235 253.336361)">ECG+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_28"/>
+     <g id="text_28">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="276.990761" transform="rotate(-0 115.72235 276.990761)">ECG+PPG</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_29"/>
+     <g id="text_29">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="300.645161" transform="rotate(-0 115.72235 300.645161)">ECG+ACC+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_30"/>
+     <g id="text_30">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="324.299561" transform="rotate(-0 115.72235 324.299561)">ECG+PPG+ACC</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_31"/>
+     <g id="text_31">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="347.953961" transform="rotate(-0 115.72235 347.953961)">ECG+PPG+PCG</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_32"/>
+     <g id="text_32">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: end; fill: #666666" x="115.72235" y="371.608361" transform="rotate(-0 115.72235 371.608361)">ECG+PPG+ACC+PCG</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_33">
+    <path d="M 119.22235 190.924237 
+L 792.30985 190.924237 
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #191919; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 238.002497 380.159437 
+L 238.002497 25.343437 
+" clip-path="url(#p6cb7bc3a8d)" style="fill: none; stroke: #ffffff; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="38.982161" transform="rotate(-0 139.019041 38.982161)">3.00</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="38.982161" transform="rotate(-0 178.612423 38.982161)">3.33</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="38.982161" transform="rotate(-0 218.205805 38.982161)">4.31</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="38.982161" transform="rotate(-0 257.799188 38.982161)">15.2</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="297.39257" y="38.982161" transform="rotate(-0 297.39257 38.982161)">3.59</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="336.985953" y="38.982161" transform="rotate(-0 336.985953 38.982161)">3.68</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="376.579335" y="38.982161" transform="rotate(-0 376.579335 38.982161)">3.56</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="38.982161" transform="rotate(-0 416.172717 38.982161)">2.90</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="38.982161" transform="rotate(-0 455.7661 38.982161)">2.01</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="38.982161" transform="rotate(-0 495.359482 38.982161)">3.09</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="38.982161" transform="rotate(-0 534.952864 38.982161)">1.66</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="38.982161" transform="rotate(-0 574.546247 38.982161)">1.44</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="38.982161" transform="rotate(-0 614.139629 38.982161)">1.91</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="38.982161" transform="rotate(-0 653.733011 38.982161)">1.67</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="38.982161" transform="rotate(-0 693.326394 38.982161)">1.71</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="38.982161" transform="rotate(-0 732.919776 38.982161)">1.61</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="38.982161" transform="rotate(-0 772.513158 38.982161)">1.98</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="62.636561" transform="rotate(-0 139.019041 62.636561)">1.97</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="178.612423" y="62.636561" transform="rotate(-0 178.612423 62.636561)">7.98</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="62.636561" transform="rotate(-0 218.205805 62.636561)">8.52</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="62.636561" transform="rotate(-0 257.799188 62.636561)">15.2</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="297.39257" y="62.636561" transform="rotate(-0 297.39257 62.636561)">3.86</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="336.985953" y="62.636561" transform="rotate(-0 336.985953 62.636561)">3.89</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="376.579335" y="62.636561" transform="rotate(-0 376.579335 62.636561)">4.11</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="62.636561" transform="rotate(-0 416.172717 62.636561)">1.99</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="62.636561" transform="rotate(-0 455.7661 62.636561)">2.29</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="62.636561" transform="rotate(-0 495.359482 62.636561)">3.62</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="62.636561" transform="rotate(-0 534.952864 62.636561)">1.62</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="62.636561" transform="rotate(-0 574.546247 62.636561)">1.57</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="62.636561" transform="rotate(-0 614.139629 62.636561)">1.97</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="62.636561" transform="rotate(-0 653.733011 62.636561)">1.79</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="62.636561" transform="rotate(-0 693.326394 62.636561)">1.83</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="62.636561" transform="rotate(-0 732.919776 62.636561)">1.90</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="62.636561" transform="rotate(-0 772.513158 62.636561)">3.06</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="86.290961" transform="rotate(-0 139.019041 86.290961)">1.63</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="178.612423" y="86.290961" transform="rotate(-0 178.612423 86.290961)">4.55</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="86.290961" transform="rotate(-0 218.205805 86.290961)">6.96</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="86.290961" transform="rotate(-0 257.799188 86.290961)">15.2</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="86.290961" transform="rotate(-0 297.39257 86.290961)">2.18</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="86.290961" transform="rotate(-0 336.985953 86.290961)">1.88</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="86.290961" transform="rotate(-0 376.579335 86.290961)">2.08</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="86.290961" transform="rotate(-0 416.172717 86.290961)">1.51</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="86.290961" transform="rotate(-0 455.7661 86.290961)">2.95</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="86.290961" transform="rotate(-0 495.359482 86.290961)">3.92</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="86.290961" transform="rotate(-0 534.952864 86.290961)">1.46</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="86.290961" transform="rotate(-0 574.546247 86.290961)">1.36</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="86.290961" transform="rotate(-0 614.139629 86.290961)">1.73</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="86.290961" transform="rotate(-0 653.733011 86.290961)">1.72</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="86.290961" transform="rotate(-0 693.326394 86.290961)">1.64</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="86.290961" transform="rotate(-0 732.919776 86.290961)">1.80</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="86.290961" transform="rotate(-0 772.513158 86.290961)">3.87</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="109.945361" transform="rotate(-0 139.019041 109.945361)">3.26</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="178.612423" y="109.945361" transform="rotate(-0 178.612423 109.945361)">3.97</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="109.945361" transform="rotate(-0 218.205805 109.945361)">6.04</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="109.945361" transform="rotate(-0 257.799188 109.945361)">15.2</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="109.945361" transform="rotate(-0 297.39257 109.945361)">3.13</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="109.945361" transform="rotate(-0 336.985953 109.945361)">3.25</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="109.945361" transform="rotate(-0 376.579335 109.945361)">3.30</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="109.945361" transform="rotate(-0 416.172717 109.945361)">2.63</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="109.945361" transform="rotate(-0 455.7661 109.945361)">2.52</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="109.945361" transform="rotate(-0 495.359482 109.945361)">4.05</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="109.945361" transform="rotate(-0 534.952864 109.945361)">1.46</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="109.945361" transform="rotate(-0 574.546247 109.945361)">1.38</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="109.945361" transform="rotate(-0 614.139629 109.945361)">1.66</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="109.945361" transform="rotate(-0 653.733011 109.945361)">1.60</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="109.945361" transform="rotate(-0 693.326394 109.945361)">1.53</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="109.945361" transform="rotate(-0 732.919776 109.945361)">1.73</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="109.945361" transform="rotate(-0 772.513158 109.945361)">2.85</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="133.599761" transform="rotate(-0 139.019041 133.599761)">3.04</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="133.599761" transform="rotate(-0 178.612423 133.599761)">2.89</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="133.599761" transform="rotate(-0 218.205805 133.599761)">5.44</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="133.599761" transform="rotate(-0 257.799188 133.599761)">15.2</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="133.599761" transform="rotate(-0 297.39257 133.599761)">1.52</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="133.599761" transform="rotate(-0 336.985953 133.599761)">1.35</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="133.599761" transform="rotate(-0 376.579335 133.599761)">1.72</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="133.599761" transform="rotate(-0 416.172717 133.599761)">1.25</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="133.599761" transform="rotate(-0 455.7661 133.599761)">3.06</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="133.599761" transform="rotate(-0 495.359482 133.599761)">3.82</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="133.599761" transform="rotate(-0 534.952864 133.599761)">1.24</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="133.599761" transform="rotate(-0 574.546247 133.599761)">1.12</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="133.599761" transform="rotate(-0 614.139629 133.599761)">1.32</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="133.599761" transform="rotate(-0 653.733011 133.599761)">1.50</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="133.599761" transform="rotate(-0 693.326394 133.599761)">1.26</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="133.599761" transform="rotate(-0 732.919776 133.599761)">1.59</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="133.599761" transform="rotate(-0 772.513158 133.599761)">3.49</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="157.254161" transform="rotate(-0 139.019041 157.254161)">2.15</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="157.254161" transform="rotate(-0 178.612423 157.254161)">2.86</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="157.254161" transform="rotate(-0 218.205805 157.254161)">5.77</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="157.254161" transform="rotate(-0 257.799188 157.254161)">15.2</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="157.254161" transform="rotate(-0 297.39257 157.254161)">2.07</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="157.254161" transform="rotate(-0 336.985953 157.254161)">1.88</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="157.254161" transform="rotate(-0 376.579335 157.254161)">2.16</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="157.254161" transform="rotate(-0 416.172717 157.254161)">1.65</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="157.254161" transform="rotate(-0 455.7661 157.254161)">3.32</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="157.254161" transform="rotate(-0 495.359482 157.254161)">4.18</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="157.254161" transform="rotate(-0 534.952864 157.254161)">1.28</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="157.254161" transform="rotate(-0 574.546247 157.254161)">1.24</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="157.254161" transform="rotate(-0 614.139629 157.254161)">1.62</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="157.254161" transform="rotate(-0 653.733011 157.254161)">1.45</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="157.254161" transform="rotate(-0 693.326394 157.254161)">1.49</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="157.254161" transform="rotate(-0 732.919776 157.254161)">1.63</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="157.254161" transform="rotate(-0 772.513158 157.254161)">3.92</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="180.908561" transform="rotate(-0 139.019041 180.908561)">3.04</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="180.908561" transform="rotate(-0 178.612423 180.908561)">1.85</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="180.908561" transform="rotate(-0 218.205805 180.908561)">5.10</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="180.908561" transform="rotate(-0 257.799188 180.908561)">15.2</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="180.908561" transform="rotate(-0 297.39257 180.908561)">1.93</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="180.908561" transform="rotate(-0 336.985953 180.908561)">1.86</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="180.908561" transform="rotate(-0 376.579335 180.908561)">2.02</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="180.908561" transform="rotate(-0 416.172717 180.908561)">1.76</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="180.908561" transform="rotate(-0 455.7661 180.908561)">3.36</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="180.908561" transform="rotate(-0 495.359482 180.908561)">4.03</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="180.908561" transform="rotate(-0 534.952864 180.908561)">1.21</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="180.908561" transform="rotate(-0 574.546247 180.908561)">1.13</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="180.908561" transform="rotate(-0 614.139629 180.908561)">1.34</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="180.908561" transform="rotate(-0 653.733011 180.908561)">1.31</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="180.908561" transform="rotate(-0 693.326394 180.908561)">1.31</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="180.908561" transform="rotate(-0 732.919776 180.908561)">1.61</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="180.908561" transform="rotate(-0 772.513158 180.908561)">4.08</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="204.562961" transform="rotate(-0 139.019041 204.562961)">1.19</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="204.562961" transform="rotate(-0 178.612423 204.562961)">0.90</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="204.562961" transform="rotate(-0 218.205805 204.562961)">3.94</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="204.562961" transform="rotate(-0 257.799188 204.562961)">15.2</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="204.562961" transform="rotate(-0 297.39257 204.562961)">0.71</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="204.562961" transform="rotate(-0 336.985953 204.562961)">1.14</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="204.562961" transform="rotate(-0 376.579335 204.562961)">1.00</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="204.562961" transform="rotate(-0 416.172717 204.562961)">0.74</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="204.562961" transform="rotate(-0 455.7661 204.562961)">2.91</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="204.562961" transform="rotate(-0 495.359482 204.562961)">3.07</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="204.562961" transform="rotate(-0 534.952864 204.562961)">0.63</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="204.562961" transform="rotate(-0 574.546247 204.562961)">0.70</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="204.562961" transform="rotate(-0 614.139629 204.562961)">0.74</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="204.562961" transform="rotate(-0 653.733011 204.562961)">0.69</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="204.562961" transform="rotate(-0 693.326394 204.562961)">0.81</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="204.562961" transform="rotate(-0 732.919776 204.562961)">1.09</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="204.562961" transform="rotate(-0 772.513158 204.562961)">3.10</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="228.217361" transform="rotate(-0 139.019041 228.217361)">1.19</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="228.217361" transform="rotate(-0 178.612423 228.217361)">0.86</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="228.217361" transform="rotate(-0 218.205805 228.217361)">3.79</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="228.217361" transform="rotate(-0 257.799188 228.217361)">15.2</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="228.217361" transform="rotate(-0 297.39257 228.217361)">0.71</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="228.217361" transform="rotate(-0 336.985953 228.217361)">1.19</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="228.217361" transform="rotate(-0 376.579335 228.217361)">0.96</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="228.217361" transform="rotate(-0 416.172717 228.217361)">0.82</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="228.217361" transform="rotate(-0 455.7661 228.217361)">3.14</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="228.217361" transform="rotate(-0 495.359482 228.217361)">3.24</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="228.217361" transform="rotate(-0 534.952864 228.217361)">0.63</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="228.217361" transform="rotate(-0 574.546247 228.217361)">0.64</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="228.217361" transform="rotate(-0 614.139629 228.217361)">0.78</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="228.217361" transform="rotate(-0 653.733011 228.217361)">0.70</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="228.217361" transform="rotate(-0 693.326394 228.217361)">0.73</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="228.217361" transform="rotate(-0 732.919776 228.217361)">1.08</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="228.217361" transform="rotate(-0 772.513158 228.217361)">3.55</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="251.871761" transform="rotate(-0 139.019041 251.871761)">1.19</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="251.871761" transform="rotate(-0 178.612423 251.871761)">0.86</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="251.871761" transform="rotate(-0 218.205805 251.871761)">4.56</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="251.871761" transform="rotate(-0 257.799188 251.871761)">15.2</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="251.871761" transform="rotate(-0 297.39257 251.871761)">0.74</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="251.871761" transform="rotate(-0 336.985953 251.871761)">1.16</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="251.871761" transform="rotate(-0 376.579335 251.871761)">0.99</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="251.871761" transform="rotate(-0 416.172717 251.871761)">0.82</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="251.871761" transform="rotate(-0 455.7661 251.871761)">3.10</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="251.871761" transform="rotate(-0 495.359482 251.871761)">3.27</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="251.871761" transform="rotate(-0 534.952864 251.871761)">0.62</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="251.871761" transform="rotate(-0 574.546247 251.871761)">0.67</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="251.871761" transform="rotate(-0 614.139629 251.871761)">0.65</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="251.871761" transform="rotate(-0 653.733011 251.871761)">0.72</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="251.871761" transform="rotate(-0 693.326394 251.871761)">0.74</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="251.871761" transform="rotate(-0 732.919776 251.871761)">1.07</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="772.513158" y="251.871761" transform="rotate(-0 772.513158 251.871761)">3.34</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="275.526161" transform="rotate(-0 139.019041 275.526161)">1.19</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="275.526161" transform="rotate(-0 178.612423 275.526161)">0.87</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="275.526161" transform="rotate(-0 218.205805 275.526161)">4.08</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="275.526161" transform="rotate(-0 257.799188 275.526161)">15.2</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="275.526161" transform="rotate(-0 297.39257 275.526161)">0.84</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="275.526161" transform="rotate(-0 336.985953 275.526161)">1.21</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="275.526161" transform="rotate(-0 376.579335 275.526161)">1.01</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="275.526161" transform="rotate(-0 416.172717 275.526161)">0.91</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="275.526161" transform="rotate(-0 455.7661 275.526161)">3.36</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="275.526161" transform="rotate(-0 495.359482 275.526161)">3.56</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="275.526161" transform="rotate(-0 534.952864 275.526161)">0.65</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="275.526161" transform="rotate(-0 574.546247 275.526161)">0.66</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="275.526161" transform="rotate(-0 614.139629 275.526161)">0.83</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="275.526161" transform="rotate(-0 653.733011 275.526161)">0.73</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="275.526161" transform="rotate(-0 693.326394 275.526161)">0.74</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="275.526161" transform="rotate(-0 732.919776 275.526161)">1.14</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="275.526161" transform="rotate(-0 772.513158 275.526161)">4.85</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="299.180561" transform="rotate(-0 139.019041 299.180561)">1.19</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="299.180561" transform="rotate(-0 178.612423 299.180561)">0.85</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="299.180561" transform="rotate(-0 218.205805 299.180561)">4.36</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="299.180561" transform="rotate(-0 257.799188 299.180561)">15.2</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="299.180561" transform="rotate(-0 297.39257 299.180561)">0.75</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="299.180561" transform="rotate(-0 336.985953 299.180561)">1.27</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="299.180561" transform="rotate(-0 376.579335 299.180561)">1.01</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="299.180561" transform="rotate(-0 416.172717 299.180561)">0.80</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="299.180561" transform="rotate(-0 455.7661 299.180561)">3.19</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="299.180561" transform="rotate(-0 495.359482 299.180561)">3.27</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="299.180561" transform="rotate(-0 534.952864 299.180561)">0.60</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="299.180561" transform="rotate(-0 574.546247 299.180561)">0.68</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="299.180561" transform="rotate(-0 614.139629 299.180561)">0.64</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="299.180561" transform="rotate(-0 653.733011 299.180561)">0.68</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="299.180561" transform="rotate(-0 693.326394 299.180561)">0.69</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="299.180561" transform="rotate(-0 732.919776 299.180561)">1.03</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="299.180561" transform="rotate(-0 772.513158 299.180561)">3.61</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="322.834961" transform="rotate(-0 139.019041 322.834961)">1.19</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="322.834961" transform="rotate(-0 178.612423 322.834961)">0.81</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="322.834961" transform="rotate(-0 218.205805 322.834961)">3.89</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="322.834961" transform="rotate(-0 257.799188 322.834961)">15.2</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="322.834961" transform="rotate(-0 297.39257 322.834961)">0.77</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="322.834961" transform="rotate(-0 336.985953 322.834961)">1.14</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="322.834961" transform="rotate(-0 376.579335 322.834961)">0.99</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="322.834961" transform="rotate(-0 416.172717 322.834961)">0.83</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="322.834961" transform="rotate(-0 455.7661 322.834961)">3.46</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="495.359482" y="322.834961" transform="rotate(-0 495.359482 322.834961)">3.54</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="322.834961" transform="rotate(-0 534.952864 322.834961)">0.65</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="322.834961" transform="rotate(-0 574.546247 322.834961)">0.61</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="322.834961" transform="rotate(-0 614.139629 322.834961)">0.77</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="322.834961" transform="rotate(-0 653.733011 322.834961)">0.67</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="322.834961" transform="rotate(-0 693.326394 322.834961)">0.75</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="322.834961" transform="rotate(-0 732.919776 322.834961)">1.17</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="322.834961" transform="rotate(-0 772.513158 322.834961)">4.16</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="346.489361" transform="rotate(-0 139.019041 346.489361)">1.19</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="346.489361" transform="rotate(-0 178.612423 346.489361)">0.80</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="346.489361" transform="rotate(-0 218.205805 346.489361)">4.17</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="346.489361" transform="rotate(-0 257.799188 346.489361)">15.2</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="346.489361" transform="rotate(-0 297.39257 346.489361)">0.80</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="346.489361" transform="rotate(-0 336.985953 346.489361)">1.15</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="346.489361" transform="rotate(-0 376.579335 346.489361)">0.99</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="346.489361" transform="rotate(-0 416.172717 346.489361)">0.86</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="346.489361" transform="rotate(-0 455.7661 346.489361)">3.40</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="346.489361" transform="rotate(-0 495.359482 346.489361)">3.71</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="346.489361" transform="rotate(-0 534.952864 346.489361)">0.64</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="346.489361" transform="rotate(-0 574.546247 346.489361)">0.65</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="346.489361" transform="rotate(-0 614.139629 346.489361)">0.73</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="346.489361" transform="rotate(-0 653.733011 346.489361)">0.67</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="346.489361" transform="rotate(-0 693.326394 346.489361)">0.75</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="346.489361" transform="rotate(-0 732.919776 346.489361)">1.13</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="346.489361" transform="rotate(-0 772.513158 346.489361)">4.51</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="139.019041" y="370.143761" transform="rotate(-0 139.019041 370.143761)">1.19</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="178.612423" y="370.143761" transform="rotate(-0 178.612423 370.143761)">0.79</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="218.205805" y="370.143761" transform="rotate(-0 218.205805 370.143761)">4.05</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="257.799188" y="370.143761" transform="rotate(-0 257.799188 370.143761)">15.2</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="297.39257" y="370.143761" transform="rotate(-0 297.39257 370.143761)">0.79</text>
+   </g>
+   <g id="text_276">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="336.985953" y="370.143761" transform="rotate(-0 336.985953 370.143761)">1.13</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="376.579335" y="370.143761" transform="rotate(-0 376.579335 370.143761)">0.97</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="416.172717" y="370.143761" transform="rotate(-0 416.172717 370.143761)">0.85</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="455.7661" y="370.143761" transform="rotate(-0 455.7661 370.143761)">3.48</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="495.359482" y="370.143761" transform="rotate(-0 495.359482 370.143761)">3.64</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="534.952864" y="370.143761" transform="rotate(-0 534.952864 370.143761)">0.60</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="574.546247" y="370.143761" transform="rotate(-0 574.546247 370.143761)">0.60</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="614.139629" y="370.143761" transform="rotate(-0 614.139629 370.143761)">0.70</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="653.733011" y="370.143761" transform="rotate(-0 653.733011 370.143761)">0.66</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="693.326394" y="370.143761" transform="rotate(-0 693.326394 370.143761)">0.74</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #191919" x="732.919776" y="370.143761" transform="rotate(-0 732.919776 370.143761)">1.28</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 7px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #ffffff" x="772.513158" y="370.143761" transform="rotate(-0 772.513158 370.143761)">4.32</text>
+   </g>
+   <g id="text_288">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #191919" transform="translate(13.962656 126.036103) rotate(-90)">ECG-free</text>
+   </g>
+   <g id="text_289">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; fill: #191919" transform="translate(13.912734 304.6809) rotate(-90)">With ECG</text>
+   </g>
+   <g id="text_290">
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #191919" x="119.22235" y="15.343437" transform="rotate(-0 119.22235 15.343437)">Window MAE by sensor combination and method (win10s5, no ctx, CV = LOSO); box = best per row</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_18">
+    <path d="M 799.28485 377.126438 
+L 816.72235 377.126438 
+L 816.72235 28.376437 
+L 799.28485 28.376437 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" id="image7e9c8f2f35" transform="scale(1 -1) translate(0 -348.48)" x="799.2" y="-28.44" width="17.64" height="348.48"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_16">
+     <g id="line2d_35">
+      <defs>
+       <path id="maf9096a66d" d="M 0 0 
+L 3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#maf9096a66d" x="816.72235" y="321.969677" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_291">
+      <!-- $\mathdefault{10^{0}}$ -->
+      <g style="fill: #666666" transform="translate(823.72235 326.109677)">
+       <text>
+        <tspan x="0" y="-0.798625" style="font-size: 9px; font-family: 'Segoe UI'; fill: #666666">1</tspan>
+        <tspan x="4.851562" y="-0.798625" style="font-size: 9px; font-family: 'Segoe UI'; fill: #666666">0</tspan>
+        <tspan x="9.789258" y="-4.515625" style="font-size: 6.3px; font-family: 'Segoe UI'; fill: #666666">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#maf9096a66d" x="816.72235" y="73.724903" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_292">
+      <!-- $\mathdefault{10^{1}}$ -->
+      <g style="fill: #666666" transform="translate(823.72235 77.864903)">
+       <text>
+        <tspan x="0" y="-0.77675" style="font-size: 9px; font-family: 'Segoe UI'; fill: #666666">1</tspan>
+        <tspan x="4.851562" y="-0.77675" style="font-size: 9px; font-family: 'Segoe UI'; fill: #666666">0</tspan>
+        <tspan x="9.789258" y="-4.49375" style="font-size: 6.3px; font-family: 'Segoe UI'; fill: #666666">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_37">
+      <defs>
+       <path id="m96b78f82ab" d="M 0 0 
+L 2 0 
+" style="stroke: #666666; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="377.04247" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="360.423279" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="346.027082" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="333.328735" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="247.240554" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="203.526819" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="172.511431" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="148.454026" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="128.797696" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="112.178505" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="97.782307" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m96b78f82ab" x="816.72235" y="85.083961" style="fill: #666666; stroke: #666666; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_293">
+     <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #666666" x="847.885162" y="202.751437" transform="rotate(-90 847.885162 202.751437)">Window MAE (bpm, log scale)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6cb7bc3a8d">
+   <rect x="119.22235" y="25.343437" width="673.0875" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

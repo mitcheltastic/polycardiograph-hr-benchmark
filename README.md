@@ -67,7 +67,7 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 |---|---|---|
 | 0 | Repository inspection | ✅ `01_inspection/INSPECTION_REPORT.md` |
 | 1 | Environment, loader, label reproduction, SNR / PPG identity, windows, QC, CV splits, baselines | ✅ `06_reports/PHASE1_REPORT.md` |
-| 2 | Per-window features, sensor-level combination search (15 subsets × ctx × 14 models) | 🔄 in progress |
+| 2 | Per-window features (323), sensor-level combination search (15 subsets × ctx × 17 methods, LOSO) | ✅ `06_reports/PHASE2_REPORT.md` |
 | 3 | Hyper-parameter tuning, channel-level selection, statistics | ⏳ planned |
 
 ## Key Phase 1 findings
@@ -84,3 +84,11 @@ the prediction folders and `logs/` are regenerable and git-ignored.
   Errors are heavy-tailed (LoA ≈ ±15 bpm).
 - WFDB and CSV agree for all 10 channels (r ≥ 0.9997). There are 16 duplicate `*(1)` WFDB files (ignored) and a
   few recordings with timestamp gaps (flagged, not dropped).
+
+## Key Phase 2 findings (LOSO, 10-s windows)
+
+- **Best ECG-free: PPG + SCG (ACC), ExtraTrees** reaches window MAE **1.12 bpm** / RMSE **2.95** (recording level 1.00 / 2.36).
+  That is −40% MAE and −69% RMSE vs the Phase 1 no-ML bar (1.66 / 7.61). Adding PCG does not help.
+- **Best with ECG:** ECG+ACC+PCG, RandomForest, MAE 0.60 / RMSE 1.50. With ECG the task is near-trivial (the label is ECG-derived).
+- ExtraTrees and RandomForest win all 30 combination × context settings. The context block (B/A status, age, sex, BMI) has no measurable effect.
+- The errors that remain are concentrated at rest (≤ 90 bpm, where ML shrinks toward the mean), above 150 bpm, and in one subject (9).
