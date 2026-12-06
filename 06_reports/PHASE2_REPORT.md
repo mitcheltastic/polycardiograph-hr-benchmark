@@ -40,7 +40,7 @@ Key takeaways:
 | A4 | `.gitignore` as specified, plus `*.parquet` (keeps `04_experiments/registry.parquet` out); `.gitattributes` normalises line endings |
 | A5 | `README.md` (title, aim, data citation + DOI 10.13026/fy9p-n277, setup, run order, folder map, phase table, findings). No LICENSE |
 | A6 | 33 staged files, 0.44 MB; asserts passed (no file > 20 MB, no .pdf/.env/02_data/.venv) |
-| A7 | Commit `a38a5b2` "Phase 0-1: …", pushed to `origin/main`. Cached credentials were used, so no sign-in prompt appeared |
+| A7 | Commit `8a9da30` "Phase 0-1: …", pushed to `origin/main`. Cached credentials were used, so no sign-in prompt appeared |
 
 ## 2. Features (Part B): `src/features.py`, `03_features/`, `00_admin/feature_dictionary.csv`
 
