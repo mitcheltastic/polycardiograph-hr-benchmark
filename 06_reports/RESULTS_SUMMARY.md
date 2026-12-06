@@ -7,7 +7,7 @@
 We used the public SensSmartTech recordings: 32 healthy volunteers, 338 thirty-second recordings at rest and after treadmill running, with heart rates of 55–181 bpm. Each recording has synchronised ECG, four light-based pulse signals (**PPG**: carotid and brachial, red 660 nm and infrared 880 nm), a heart-sound microphone (**PCG**) and a chest accelerometer (**SCG**, the chest vibration of each heartbeat).
 
 **Steps:**
-1. **Reproduce the reference heart rate.** We reproduced the dataset's reference heart rate from the ECG (agreement 0.19 bpm) and found that two PPG wavelength labels in the data files are swapped.
+1. **Reproduce the reference heart rate.** We reproduced the dataset's reference heart rate from the ECG (agreement 0.19 bpm). We also found that the 660/880 nm wavelength tags in the data files are swapped at both PPG sites (carotid and brachial), so all four PPG column labels are affected. We use corrected channel names throughout.
 2. **Cut and summarise the signals.** Recordings were cut into 10-second windows (1690 in total). For each channel and window we computed simple heart-rate estimates and signal-quality indicators.
 3. **Test sensor combinations and models.** We tested every sensor and channel combination with simple signal processing and 13 machine-learning models: about 1750 evaluated configurations in total.
 4. **Score fairly.** Every score is **leave-one-subject-out**: the model is trained on 31 people and tested on the 32nd, for each person in turn. The scores therefore describe performance on *new people*.

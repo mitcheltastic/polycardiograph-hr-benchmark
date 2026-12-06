@@ -13,6 +13,7 @@ __pycache__/
 05_results/models/
 logs/
 *.pdf
+!06_reports/RESULTS_SUMMARY.pdf
 *.joblib
 *.pkl
 *.parquet
