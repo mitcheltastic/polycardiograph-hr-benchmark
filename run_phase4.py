@@ -1,11 +1,12 @@
 """Phase 4 pipeline (presentation only; reads existing results, changes none):
 
-    .venv\Scripts\python.exe run_phase4.py            # tables, dashboard, headless check
+    .venv\Scripts\python.exe run_phase4.py            # tables, dashboard, headless check, summary PDF
     .venv\Scripts\python.exe run_phase4.py dashboard  # selected steps
 
   tables     05_results/tables/paper_tables.xlsx + 06_reports/tables/T1..T7.{csv,md}
   dashboard  07_dashboard/index.html (self-contained, offline; plotly.js inlined)
   check      headless Chrome/Edge render of every tab, JS/console error check, 3 screenshots
+  pdf        06_reports/RESULTS_SUMMARY.pdf from 06_reports/RESULTS_SUMMARY.md (+ 2 figures)
 """
 from __future__ import annotations
 
@@ -14,7 +15,7 @@ import sys
 
 from src import config as C
 
-STEPS = ["tables", "dashboard", "check"]
+STEPS = ["tables", "dashboard", "check", "pdf"]
 
 
 def main(argv: list[str]) -> None:
@@ -31,6 +32,9 @@ def main(argv: list[str]) -> None:
         elif step == "check":
             from src import dashboard_check
             dashboard_check.main()
+        elif step == "pdf":
+            from src import build_summary_pdf
+            build_summary_pdf.main()
         else:
             raise SystemExit(f"unknown step {step}; choose from {STEPS}")
 
