@@ -1,0 +1,214 @@
+{
+  "generated": "2026-12-06T15:49:21",
+  "ecg_free_headline_nested": {
+    "run_id": "a6e6c8266382",
+    "window_mae": 0.8218053056589377,
+    "window_mae_ci95": [
+      0.6145252580361246,
+      1.1102060480425813
+    ],
+    "window_rmse": 2.17306505146039,
+    "window_rmse_ci95": [
+      1.1148294092705087,
+      3.1830945133506394
+    ],
+    "channels": "ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z+pcg",
+    "method": "nestedA[63subsets|ET200|optuna15x3]:ExtraTrees",
+    "cv_scheme": "loso",
+    "feature_version": "p3-v3",
+    "ba_bias": 0.09785730898842997,
+    "ba_loa": [
+      -4.158288832207191,
+      4.3540034501840505
+    ],
+    "recording_mae": 0.7643586059288188,
+    "recording_rmse": 1.7952991611366673,
+    "mae_hr_le90": 1.1569491890769883,
+    "mae_hr_gt150": 2.596910350706979
+  },
+  "with_ecg_reference_nested": null,
+  "with_ecg_reference_note": "Nested with-ECG run skipped (over runtime budget); best non-nested with-ECG (Phase 3a, LOSO): ecg_V3+ecg_V4+ppg_car660+pcg LightGBM, MAE 0.538, RMSE 1.17",
+  "best_tuned_trackB": {
+    "run_id": "aa637671ef84",
+    "window_mae": 0.7454751135322977,
+    "window_mae_ci95": [
+      0.5907848048289595,
+      0.9700454330327589
+    ],
+    "window_rmse": 2.084305255351776,
+    "window_rmse_ci95": [
+      0.9644939074304765,
+      3.2515463715897734
+    ],
+    "channels": "ppg_bra660+acc_z+pcg",
+    "method": "gate:ExtraTrees|Huber",
+    "cv_scheme": "loso",
+    "feature_version": "p3-v3",
+    "ba_bias": 0.12035677985052547,
+    "ba_loa": [
+      -3.959272081500864,
+      4.199985641201915
+    ],
+    "recording_mae": 0.6652735482946537,
+    "recording_rmse": 1.5960757809378403,
+    "mae_hr_le90": 1.0423362326290548,
+    "mae_hr_gt150": 1.5908192581786782,
+    "label": "Gated ET|Huber"
+  },
+  "references": {
+    "Phase 2 best (v1 PPG+ACC ET)": {
+      "run_id": "20cb01468037",
+      "window_mae": 1.1240143049958333,
+      "window_mae_ci95": [
+        0.8170633347010327,
+        1.5579824071420048
+      ],
+      "window_rmse": 2.9500113052568997,
+      "window_rmse_ci95": [
+        1.6594427641574319,
+        4.157858746232633
+      ],
+      "channels": "ppg_car660+ppg_car880+ppg_bra660+ppg_bra880+acc_z",
+      "method": "ExtraTrees",
+      "cv_scheme": "loso",
+      "feature_version": "p2-v1",
+      "ba_bias": 0.1361428836669135,
+      "ba_loa": [
+        -5.641428258198699,
+        5.913714025532526
+      ],
+      "recording_mae": 0.9994643978350769,
+      "recording_rmse": 2.3624713858846187,
+      "mae_hr_le90": 2.071391890573248,
+      "mae_hr_gt150": 4.406152941690394
+    },
+    "Phase 3a best (v2 b660+acc+pcg ET)": {
+      "run_id": "b8aea02012ad",
+      "window_mae": 0.8624642522378818,
+      "window_mae_ci95": [
+        0.6201846057883593,
+        1.2068507334375755
+      ],
+      "window_rmse": 2.3080991233644426,
+      "window_rmse_ci95": [
+        1.170375421467496,
+        3.325491969484193
+      ],
+      "channels": "ppg_bra660+acc_z+pcg",
+      "method": "ExtraTrees",
+      "cv_scheme": "loso",
+      "feature_version": "p2-v2",
+      "ba_bias": 0.15589889758873882,
+      "ba_loa": [
+        -4.358980070499402,
+        4.67077786567688
+      ],
+      "recording_mae": 0.7870397312684093,
+      "recording_rmse": 1.8716670115383032,
+      "mae_hr_le90": 1.4327518963076948,
+      "mae_hr_gt150": 2.583311018181477
+    },
+    "No-ML best (P2 PPG best single)": {
+      "run_id": "b70db487935e",
+      "window_mae": 1.6306516707776961,
+      "window_mae_ci95": [
+        1.2452637979039838,
+        2.0925625173028632
+      ],
+      "window_rmse": 5.75679522732785,
+      "window_rmse_ci95": [
+        3.4155048625040263,
+        7.874782692440691
+      ],
+      "channels": NaN,
+      "method": "nml_best_single",
+      "cv_scheme": "loso",
+      "feature_version": NaN,
+      "ba_bias": -0.37201047614517696,
+      "ba_loa": [
+        -11.635078303088479,
+        10.891057350798127
+      ],
+      "recording_mae": 1.2851353519121047,
+      "recording_rmse": 4.031564679984731,
+      "mae_hr_le90": 1.7182543446926513,
+      "mae_hr_gt150": 12.75608534161749
+    }
+  },
+  "comparisons": [
+    {
+      "a": "Nested headline (track A)",
+      "b": "Phase 2 best (v1 PPG+ACC ET)",
+      "mae_a": 0.8218053056589377,
+      "mae_b": 1.1240143049958333,
+      "median_subject_mae_a": 0.6810036209362822,
+      "median_subject_mae_b": 0.8160530549142939,
+      "subjects_a_better": 29,
+      "p_raw": 2.980232238769531e-07,
+      "p_holm": 1.7881393432617188e-06
+    },
+    {
+      "a": "Nested headline (track A)",
+      "b": "Phase 3a best (v2 b660+acc+pcg ET)",
+      "mae_a": 0.8218053056589377,
+      "mae_b": 0.8624642522378818,
+      "median_subject_mae_a": 0.6810036209362822,
+      "median_subject_mae_b": 0.6364440573540664,
+      "subjects_a_better": 19,
+      "p_raw": 0.13363895611837506,
+      "p_holm": 0.5345558244735003
+    },
+    {
+      "a": "Nested headline (track A)",
+      "b": "No-ML best (P2 PPG best single)",
+      "mae_a": 0.8218053056589377,
+      "mae_b": 1.6306516707776961,
+      "median_subject_mae_a": 0.6810036209362822,
+      "median_subject_mae_b": 1.214229395505479,
+      "subjects_a_better": 29,
+      "p_raw": 7.71600753068924e-06,
+      "p_holm": 3.85800376534462e-05
+    },
+    {
+      "a": "Nested headline (track A)",
+      "b": "Track-B best: RandomForest (tuned)",
+      "mae_a": 0.8218053056589377,
+      "mae_b": 0.7494042853564792,
+      "median_subject_mae_a": 0.6810036209362822,
+      "median_subject_mae_b": 0.6334685398145254,
+      "subjects_a_better": 16,
+      "p_raw": 0.78912592260167,
+      "p_holm": 0.78912592260167
+    },
+    {
+      "a": "Track-B best: RandomForest (tuned)",
+      "b": "Gated ET|Huber",
+      "mae_a": 0.7494042853564792,
+      "mae_b": 0.7454751135322977,
+      "median_subject_mae_a": 0.6334685398145254,
+      "median_subject_mae_b": 0.6416276367178209,
+      "subjects_a_better": 21,
+      "p_raw": 0.32171454932540655,
+      "p_holm": 0.6434290986508131
+    },
+    {
+      "a": "Gated ET|Huber",
+      "b": "Phase 3a best (v2 b660+acc+pcg ET)",
+      "mae_a": 0.7454751135322977,
+      "mae_b": 0.8624642522378818,
+      "median_subject_mae_a": 0.6416276367178209,
+      "median_subject_mae_b": 0.6364440573540664,
+      "subjects_a_better": 17,
+      "p_raw": 0.16004515811800957,
+      "p_holm": 0.5345558244735003
+    }
+  ],
+  "protocol": {
+    "outer_cv": "LOSO (32 subjects)",
+    "inner_cv": "GroupKFold(3)",
+    "optuna_trials": 15,
+    "fallbacks_applied": "(a)+(b) 15 trials",
+    "feature_version": "p3-v3",
+    "window": "10 s, step 5 s"
+  }
+}

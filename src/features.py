@@ -37,7 +37,7 @@ PEAK_DIST_S = 0.28              # max 214 bpm
 ACF_LAG_S = (0.28, 1.5)
 CONC_HALF_BW = 0.1              # Hz, spectral concentration half-width
 ACF_MIN_HEIGHT_V2 = 0.3
-VERSIONS = {"v1": "p2-v1", "v2": "p2-v2"}   # feature-file suffix -> registry feature version
+VERSIONS = {"v1": "p2-v1", "v2": "p2-v2", "v3": "p3-v3"}   # feature-file suffix -> registry feature version
 ENV_BANDS = {"pcg": (25.0, 150.0), "acc_z": (10.0, 40.0)}
 # broadband "clean" signal per sensor: (fs, low, high) and relative band-power edges
 CLEAN = {"ecg": (250, 0.5, None), "ppg": (100, 0.5, 8.0), "pcg": (1000, 25.0, 400.0), "acc": (250, 1.0, 40.0)}
@@ -130,7 +130,11 @@ def _band_power(f, P, lo, hi):
     return float(np.trapezoid(P[m], f[m])) if m.sum() > 1 else 0.0
 
 
-def hr_family(s: dict, version: str = "v1") -> tuple[dict, dict]:
+def hr_family(s: dict, version: str = "v1", sensor: str = "") -> tuple[dict, dict]:
+    """v1/v2: one rule for all sensors. v3 (sensor-specific): ACF = v1 first-peak rule for PPG, v2
+    highest-peak rule for ECG/PCG/ACC; harmonic = v2 product spectrum for ECG/PCG/ACC, none for PPG."""
+    acf_rule = version if version in ("v1", "v2") else ("v1" if sensor == "ppg" else "v2")
+    harm_rule = version if version in ("v1", "v2") else (None if sensor == "ppg" else "v2")
     f, P = _psd(s["hrband"], FS_HR)
     band = (f >= HR_LO) & (f <= HR_HI)
     fb, Pb = f[band], P[band]
@@ -151,10 +155,10 @@ def hr_family(s: dict, version: str = "v1") -> tuple[dict, dict]:
             out[f"peak{k + 1}_relpow"] = np.nan
     f2, P2 = _psd(s["broad"], FS_HR)
     grid = f2[(f2 >= HR_LO) & (f2 <= HR_HI)]
-    if version == "v1":                 # harmonic SUM on the broadband PSD
+    if harm_rule == "v1":               # harmonic SUM on the broadband PSD
         hs = sum(np.interp(h * grid, f2, P2) for h in (1, 2, 3))
         out["harmsum_hr"] = 60 * grid[np.argmax(hs)]
-    else:                               # v2: harmonic PRODUCT spectrum (log domain), f in 0.7-3.5 Hz
+    elif harm_rule == "v2":             # v2: harmonic PRODUCT spectrum (log domain), f in 0.7-3.5 Hz
         lp = sum(np.log(np.interp(h * grid, f2, P2) + 1e-30) for h in (1, 2, 3))
         out["harmprod_hr"] = 60 * grid[np.argmax(lp)]
     # autocorrelation of the HR-band signal
@@ -164,7 +168,7 @@ def hr_family(s: dict, version: str = "v1") -> tuple[dict, dict]:
     acf = acf / (acf[0] + 1e-30)
     a, b = int(ACF_LAG_S[0] * FS_HR), min(int(ACF_LAG_S[1] * FS_HR), n - 1)
     seg = acf[a:b + 1]
-    if version == "v1":                 # first ACF peak with prominence >= 0.05
+    if acf_rule == "v1":                # first ACF peak with prominence >= 0.05
         pk, _ = ss.find_peaks(seg, prominence=0.05)
         if len(pk):
             lag = a + pk[0]
@@ -242,7 +246,7 @@ def channel_features(seg: np.ndarray, channel: str, version: str = "v1") -> dict
     assert isinstance(seg, np.ndarray) and seg.ndim == 1, "channel_features takes a single 1-D segment"
     sensor = C.SENSOR_OF[channel]
     s = channel_signals(seg, channel)
-    hr, aux = hr_family(s, version)
+    hr, aux = hr_family(s, version, sensor)
     fam = {"hr": hr, "quality": quality_family(s, aux, sensor), "stat": stat_family(s, sensor), "ibi": ibi_family(aux)}
     return {f"{channel}__{fm}__{k}": v for fm, d in fam.items() for k, v in d.items()}
 

@@ -43,6 +43,7 @@ scripts (`run_phase*.py`) or modules (`python -m src.<module>`). Never put `src/
 .venv\Scripts\python.exe run_phase1.py      &REM io, rpeaks, snr, qc, windows, splits, baselines (~1.5 min)
 .venv\Scripts\python.exe run_phase2.py      &REM features, QA, combination search, figures
 .venv\Scripts\python.exe run_phase3a.py     &REM bench, estimate (guard), v2 features, approaches, channel search, ablation, stats, figures
+.venv\Scripts\python.exe run_phase3b.py     &REM calib, estimate (guard/fallbacks), v3, gated, tuned models, nested headline, stats, consolidation
 ```
 
 Each step can be run on its own, e.g. `run_phase1.py snr qc`. Outputs in `02_data/`, `03_features/`,
@@ -52,8 +53,8 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 
 | Path | Content |
 |---|---|
-| `src/` | Reusable code: `config` (paths from `.env`, constants, channel identity), `io`, `dsp`, `rpeaks`, `snr`, `qc`, `windows`, `splits`, `metrics` (single source of truth), `baselines`, `features` (v1/v2), `experiments` (Phase 2), `engine` (channel-level configs, residual/ensemble/nested stacking, cost model), `phase3a`, `stats` |
-| `run_phase1.py`, `run_phase2.py`, `run_phase3a.py` | Pipelines in run order |
+| `src/` | Reusable code: `config` (paths from `.env`, constants, channel identity), `io`, `dsp`, `rpeaks`, `snr`, `qc`, `windows`, `splits`, `metrics` (single source of truth), `baselines`, `features` (v1/v2), `experiments` (Phase 2), `engine` (channel-level configs, residual/ensemble/nested stacking, cost model), `phase3a`, `stats`, `fusion_v3` (quality-aware fusion), `tuning` (search spaces, nested workers), `phase3b`, `stats3b`, `consolidate` |
+| `run_phase1.py` ... `run_phase3b.py` | Pipelines in run order |
 | `00_admin/` | `requirements.txt`, `feature_dictionary.csv` |
 | `01_inspection/` | Initial repository and data inspection (report and script) |
 | `02_data/` | *(ignored)* clean demographics, R peaks, quality flags, label tables, `splits.json` |
@@ -70,7 +71,8 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 | 1 | Environment, loader, label reproduction, SNR / PPG identity, windows, QC, CV splits, baselines | ✅ `06_reports/PHASE1_REPORT.md` |
 | 2 | Per-window features (323), sensor-level combination search (15 subsets × ctx × 17 methods, LOSO) | ✅ `06_reports/PHASE2_REPORT.md` |
 | 3a | Feature v2, residual/ensemble/stacking, channel-level search (63 + 960 subsets), family ablation, statistics | ✅ `06_reports/PHASE3A_REPORT.md` |
-| 3b | Nested hyper-parameter tuning, sensor-specific features (v3), final unbiased estimate | ⏳ planned |
+| 3b | Feature v3, gated Huber/ET, fully nested headline (track A), 12 tuned models (track B), consolidation | ✅ `06_reports/PHASE3B_REPORT.md` |
+| 4 | Dashboard on `all_runs.csv`, `per_subject_all.csv`, `headline.json` | ⏳ planned |
 
 ## Key Phase 1 findings
 
@@ -104,3 +106,15 @@ the prediction folders and `logs/` are regenerable and git-ignored.
 - Channel marginal contributions (ECG-free): PCG −0.64, ACC −0.51, b660 −0.36 bpm; the 880 nm PPG channels slightly hurt.
 - Residual learning, mean ensembling and nested stacking did not beat plain ExtraTrees. ExtraTrees configurations with
   PCG + ACC + any PPG form a statistical tie group. Subject 9's errors come from a failing PCG (SNR 1.2 dB).
+
+## Headline result (Phase 3b, fully nested, LOSO)
+
+- **ECG-free heart rate from PPG (carotid + brachial 660 nm) + SCG (ACC) + PCG:** window MAE **0.82 bpm**
+  [95% CI 0.61–1.11], RMSE **2.17** [1.11–3.18], Bland–Altman bias +0.10 bpm (LoA −4.2 to +4.4), recording-level MAE **0.76** / RMSE 1.80.
+  The channel subset and hyper-parameters were chosen *inside* each outer fold (inner GroupKFold(3), Optuna 15 trials).
+- That is −27% MAE vs Phase 2 (p = 1.8 × 10⁻⁶, better in 29/32 subjects) and half the error of the best no-ML method (p = 3.9 × 10⁻⁵).
+  It is statistically indistinguishable from the optimistic non-nested configurations (p ≥ 0.53).
+- On the fixed subset, the gated ExtraTrees/Huber model (0.745) and tuned RandomForest/XGBoost (0.75) lead a large tie group.
+  CatBoost, SVR, KNN and MLP are significantly worse.
+- Dashboard-ready outputs: `05_results/tables/all_runs.csv` (1752 runs), `per_subject_all.csv`, `headline.json`
+  (dictionary in `00_admin/results_dictionary.md`).

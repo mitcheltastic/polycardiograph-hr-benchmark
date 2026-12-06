@@ -1,0 +1,41 @@
+{
+  "n_jobs": 12,
+  "cost_a": {
+    "ExtraTrees": 2.8274369639076753e-05,
+    "RandomForest": 5.455077749048197e-05,
+    "LightGBM": 2.160261737173587e-05,
+    "XGBoost": 4.1801871820990646e-05,
+    "CatBoost": 0.00015191043618690043,
+    "HistGB": 3.542239802681405e-05,
+    "Huber": 2.7131942676058464e-05,
+    "Ridge": 1.9526111143497058e-07,
+    "ElasticNet": 5.928782002327606e-07,
+    "SVR": 3.6913212060110655e-07,
+    "KNN": 1.9363626569785441e-07,
+    "MLP": 1.3844320439908195e-05,
+    "ET_select": 4.496133811722163e-05,
+    "LGBM_select": 8.786961785489714e-06,
+    "ExtraTrees_p2": 2.5382054057055228e-05,
+    "Huber_p2": 1.0748137973136532e-05
+  },
+  "nf_fixed": 117,
+  "catboost_task": "GPU",
+  "catboost_cpu_fit_s": 23.265539033332363,
+  "catboost_gpu_fit_s": 2.0085207000010996,
+  "fallback_level": "(a)+(b) 15 trials",
+  "inner_k": 3,
+  "n_trials": 15,
+  "outer_A": "loso",
+  "ecg_reference_outer": null,
+  "estimate_total_h": 2.4755518894629245,
+  "feature_version": "p3-v3",
+  "v3_decision": {
+    "mean_mae_v2": 0.9354888606231015,
+    "mean_mae_v3": 0.8851875280669227,
+    "kept_v3": true,
+    "rule": "keep v3 if mean MAE over the 3 sets <= v2 + 0.005 (development decision)"
+  },
+  "trackB_best_model": "RandomForest",
+  "trackB_best_run": "16b108d09751",
+  "win8_run": "7054f15d7cde"
+}

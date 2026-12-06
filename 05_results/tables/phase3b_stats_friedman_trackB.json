@@ -1,0 +1,29 @@
+{
+  "set": "trackB",
+  "k": 17,
+  "N_subjects": 32,
+  "chi2": 292.10034853881797,
+  "p": 1.100208291774659e-52,
+  "nemenyi_cd": 4.365511009607008,
+  "mean_ranks": {
+    "RandomForest (tuned)": 4.781,
+    "ExtraTrees (tuned)": 5.0,
+    "XGBoost (tuned)": 5.125,
+    "Gated ET|Huber": 5.234,
+    "ExtraTrees (default)": 5.328,
+    "LightGBM (tuned)": 6.562,
+    "No-ML median": 6.906,
+    "ElasticNet (tuned)": 6.938,
+    "HistGB (tuned)": 7.656,
+    "Huber (tuned)": 8.156,
+    "Ridge (tuned)": 10.656,
+    "SVR (tuned)": 10.969,
+    "CatBoost (tuned)": 11.625,
+    "No-ML best single": 12.969,
+    "MLP (tuned)": 14.312,
+    "KNN (tuned)": 15.344,
+    "No-ML q-weighted": 15.438
+  },
+  "best_by_rank": "RandomForest (tuned)",
+  "n_sig_vs_best": 8
+}

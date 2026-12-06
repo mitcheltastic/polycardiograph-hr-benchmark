@@ -1,0 +1,324 @@
+name,channel,sensor,family,description,unit
+ecg_I__hr__welch_hr,ecg_I,ecg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_I__hr__peak1_hr,ecg_I,ecg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_I__hr__peak1_relpow,ecg_I,ecg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_I__hr__peak2_hr,ecg_I,ecg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_I__hr__peak2_relpow,ecg_I,ecg,hr,power within +-0.1 Hz of peak 2 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_I__hr__peak3_hr,ecg_I,ecg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_I__hr__peak3_relpow,ecg_I,ecg,hr,power within +-0.1 Hz of peak 3 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_I__hr__harmprod_hr,ecg_I,ecg,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_I__hr__acf_hr,ecg_I,ecg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_I__hr__peakcount_hr,ecg_I,ecg,hr,60 / median inter-peak interval of the pulse signal [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_I__quality__spec_conc,ecg_I,ecg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_I__quality__acf_height,ecg_I,ecg,quality,normalised autocorrelation at the acf_hr lag [QRS-energy (5-20 Hz^2) signal],unitless
+ecg_I__quality__ibi_cv,ecg_I,ecg,quality,coefficient of variation of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_I__quality__skew,ecg_I,ecg,quality,skewness of the broadband clean signal,unitless
+ecg_I__quality__kurtosis,ecg_I,ecg,quality,excess kurtosis of the broadband clean signal,unitless
+ecg_I__quality__zcr,ecg_I,ecg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ecg_I__stat__rms,ecg_I,ecg,stat,RMS of clean signal,sensor unit
+ecg_I__stat__std,ecg_I,ecg,stat,standard deviation of clean signal,sensor unit
+ecg_I__stat__iqr,ecg_I,ecg,stat,interquartile range of clean signal,sensor unit
+ecg_I__stat__spec_entropy,ecg_I,ecg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ecg_I__stat__bp_0.5_5hz,ecg_I,ecg,stat,relative band power 0.5-5hz,ratio
+ecg_I__stat__bp_5_15hz,ecg_I,ecg,stat,relative band power 5-15hz,ratio
+ecg_I__stat__bp_15_40hz,ecg_I,ecg,stat,relative band power 15-40hz,ratio
+ecg_I__stat__bp_40_100hz,ecg_I,ecg,stat,relative band power 40-100hz,ratio
+ecg_I__stat__hjorth_activity,ecg_I,ecg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ecg_I__stat__hjorth_mobility,ecg_I,ecg,stat,Hjorth mobility of clean signal,1/sample
+ecg_I__stat__hjorth_complexity,ecg_I,ecg,stat,Hjorth complexity of clean signal,unitless
+ecg_I__ibi__ibi_mean_ms,ecg_I,ecg,ibi,mean inter-peak interval (channel's own peaks) [QRS-energy (5-20 Hz^2) signal],ms
+ecg_I__ibi__ibi_median_ms,ecg_I,ecg,ibi,median inter-peak interval [QRS-energy (5-20 Hz^2) signal],ms
+ecg_I__ibi__ibi_std_ms,ecg_I,ecg,ibi,SD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_I__ibi__ibi_rmssd_ms,ecg_I,ecg,ibi,RMSSD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_I__ibi__n_peaks,ecg_I,ecg,ibi,number of detected pulse peaks [QRS-energy (5-20 Hz^2) signal],count
+ecg_II__hr__welch_hr,ecg_II,ecg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_II__hr__peak1_hr,ecg_II,ecg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_II__hr__peak1_relpow,ecg_II,ecg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_II__hr__peak2_hr,ecg_II,ecg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_II__hr__peak2_relpow,ecg_II,ecg,hr,power within +-0.1 Hz of peak 2 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_II__hr__peak3_hr,ecg_II,ecg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_II__hr__peak3_relpow,ecg_II,ecg,hr,power within +-0.1 Hz of peak 3 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_II__hr__harmprod_hr,ecg_II,ecg,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_II__hr__acf_hr,ecg_II,ecg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_II__hr__peakcount_hr,ecg_II,ecg,hr,60 / median inter-peak interval of the pulse signal [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_II__quality__spec_conc,ecg_II,ecg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_II__quality__acf_height,ecg_II,ecg,quality,normalised autocorrelation at the acf_hr lag [QRS-energy (5-20 Hz^2) signal],unitless
+ecg_II__quality__ibi_cv,ecg_II,ecg,quality,coefficient of variation of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_II__quality__skew,ecg_II,ecg,quality,skewness of the broadband clean signal,unitless
+ecg_II__quality__kurtosis,ecg_II,ecg,quality,excess kurtosis of the broadband clean signal,unitless
+ecg_II__quality__zcr,ecg_II,ecg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ecg_II__stat__rms,ecg_II,ecg,stat,RMS of clean signal,sensor unit
+ecg_II__stat__std,ecg_II,ecg,stat,standard deviation of clean signal,sensor unit
+ecg_II__stat__iqr,ecg_II,ecg,stat,interquartile range of clean signal,sensor unit
+ecg_II__stat__spec_entropy,ecg_II,ecg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ecg_II__stat__bp_0.5_5hz,ecg_II,ecg,stat,relative band power 0.5-5hz,ratio
+ecg_II__stat__bp_5_15hz,ecg_II,ecg,stat,relative band power 5-15hz,ratio
+ecg_II__stat__bp_15_40hz,ecg_II,ecg,stat,relative band power 15-40hz,ratio
+ecg_II__stat__bp_40_100hz,ecg_II,ecg,stat,relative band power 40-100hz,ratio
+ecg_II__stat__hjorth_activity,ecg_II,ecg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ecg_II__stat__hjorth_mobility,ecg_II,ecg,stat,Hjorth mobility of clean signal,1/sample
+ecg_II__stat__hjorth_complexity,ecg_II,ecg,stat,Hjorth complexity of clean signal,unitless
+ecg_II__ibi__ibi_mean_ms,ecg_II,ecg,ibi,mean inter-peak interval (channel's own peaks) [QRS-energy (5-20 Hz^2) signal],ms
+ecg_II__ibi__ibi_median_ms,ecg_II,ecg,ibi,median inter-peak interval [QRS-energy (5-20 Hz^2) signal],ms
+ecg_II__ibi__ibi_std_ms,ecg_II,ecg,ibi,SD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_II__ibi__ibi_rmssd_ms,ecg_II,ecg,ibi,RMSSD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_II__ibi__n_peaks,ecg_II,ecg,ibi,number of detected pulse peaks [QRS-energy (5-20 Hz^2) signal],count
+ecg_V3__hr__welch_hr,ecg_V3,ecg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V3__hr__peak1_hr,ecg_V3,ecg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V3__hr__peak1_relpow,ecg_V3,ecg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V3__hr__peak2_hr,ecg_V3,ecg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V3__hr__peak2_relpow,ecg_V3,ecg,hr,power within +-0.1 Hz of peak 2 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V3__hr__peak3_hr,ecg_V3,ecg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V3__hr__peak3_relpow,ecg_V3,ecg,hr,power within +-0.1 Hz of peak 3 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V3__hr__harmprod_hr,ecg_V3,ecg,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_V3__hr__acf_hr,ecg_V3,ecg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_V3__hr__peakcount_hr,ecg_V3,ecg,hr,60 / median inter-peak interval of the pulse signal [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V3__quality__spec_conc,ecg_V3,ecg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V3__quality__acf_height,ecg_V3,ecg,quality,normalised autocorrelation at the acf_hr lag [QRS-energy (5-20 Hz^2) signal],unitless
+ecg_V3__quality__ibi_cv,ecg_V3,ecg,quality,coefficient of variation of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V3__quality__skew,ecg_V3,ecg,quality,skewness of the broadband clean signal,unitless
+ecg_V3__quality__kurtosis,ecg_V3,ecg,quality,excess kurtosis of the broadband clean signal,unitless
+ecg_V3__quality__zcr,ecg_V3,ecg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ecg_V3__stat__rms,ecg_V3,ecg,stat,RMS of clean signal,sensor unit
+ecg_V3__stat__std,ecg_V3,ecg,stat,standard deviation of clean signal,sensor unit
+ecg_V3__stat__iqr,ecg_V3,ecg,stat,interquartile range of clean signal,sensor unit
+ecg_V3__stat__spec_entropy,ecg_V3,ecg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ecg_V3__stat__bp_0.5_5hz,ecg_V3,ecg,stat,relative band power 0.5-5hz,ratio
+ecg_V3__stat__bp_5_15hz,ecg_V3,ecg,stat,relative band power 5-15hz,ratio
+ecg_V3__stat__bp_15_40hz,ecg_V3,ecg,stat,relative band power 15-40hz,ratio
+ecg_V3__stat__bp_40_100hz,ecg_V3,ecg,stat,relative band power 40-100hz,ratio
+ecg_V3__stat__hjorth_activity,ecg_V3,ecg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ecg_V3__stat__hjorth_mobility,ecg_V3,ecg,stat,Hjorth mobility of clean signal,1/sample
+ecg_V3__stat__hjorth_complexity,ecg_V3,ecg,stat,Hjorth complexity of clean signal,unitless
+ecg_V3__ibi__ibi_mean_ms,ecg_V3,ecg,ibi,mean inter-peak interval (channel's own peaks) [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V3__ibi__ibi_median_ms,ecg_V3,ecg,ibi,median inter-peak interval [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V3__ibi__ibi_std_ms,ecg_V3,ecg,ibi,SD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V3__ibi__ibi_rmssd_ms,ecg_V3,ecg,ibi,RMSSD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V3__ibi__n_peaks,ecg_V3,ecg,ibi,number of detected pulse peaks [QRS-energy (5-20 Hz^2) signal],count
+ecg_V4__hr__welch_hr,ecg_V4,ecg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V4__hr__peak1_hr,ecg_V4,ecg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V4__hr__peak1_relpow,ecg_V4,ecg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V4__hr__peak2_hr,ecg_V4,ecg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V4__hr__peak2_relpow,ecg_V4,ecg,hr,power within +-0.1 Hz of peak 2 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V4__hr__peak3_hr,ecg_V4,ecg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V4__hr__peak3_relpow,ecg_V4,ecg,hr,power within +-0.1 Hz of peak 3 / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V4__hr__harmprod_hr,ecg_V4,ecg,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_V4__hr__acf_hr,ecg_V4,ecg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [QRS-energy (5-20 Hz^2) signal]",bpm
+ecg_V4__hr__peakcount_hr,ecg_V4,ecg,hr,60 / median inter-peak interval of the pulse signal [QRS-energy (5-20 Hz^2) signal],bpm
+ecg_V4__quality__spec_conc,ecg_V4,ecg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V4__quality__acf_height,ecg_V4,ecg,quality,normalised autocorrelation at the acf_hr lag [QRS-energy (5-20 Hz^2) signal],unitless
+ecg_V4__quality__ibi_cv,ecg_V4,ecg,quality,coefficient of variation of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ratio
+ecg_V4__quality__skew,ecg_V4,ecg,quality,skewness of the broadband clean signal,unitless
+ecg_V4__quality__kurtosis,ecg_V4,ecg,quality,excess kurtosis of the broadband clean signal,unitless
+ecg_V4__quality__zcr,ecg_V4,ecg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ecg_V4__stat__rms,ecg_V4,ecg,stat,RMS of clean signal,sensor unit
+ecg_V4__stat__std,ecg_V4,ecg,stat,standard deviation of clean signal,sensor unit
+ecg_V4__stat__iqr,ecg_V4,ecg,stat,interquartile range of clean signal,sensor unit
+ecg_V4__stat__spec_entropy,ecg_V4,ecg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ecg_V4__stat__bp_0.5_5hz,ecg_V4,ecg,stat,relative band power 0.5-5hz,ratio
+ecg_V4__stat__bp_5_15hz,ecg_V4,ecg,stat,relative band power 5-15hz,ratio
+ecg_V4__stat__bp_15_40hz,ecg_V4,ecg,stat,relative band power 15-40hz,ratio
+ecg_V4__stat__bp_40_100hz,ecg_V4,ecg,stat,relative band power 40-100hz,ratio
+ecg_V4__stat__hjorth_activity,ecg_V4,ecg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ecg_V4__stat__hjorth_mobility,ecg_V4,ecg,stat,Hjorth mobility of clean signal,1/sample
+ecg_V4__stat__hjorth_complexity,ecg_V4,ecg,stat,Hjorth complexity of clean signal,unitless
+ecg_V4__ibi__ibi_mean_ms,ecg_V4,ecg,ibi,mean inter-peak interval (channel's own peaks) [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V4__ibi__ibi_median_ms,ecg_V4,ecg,ibi,median inter-peak interval [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V4__ibi__ibi_std_ms,ecg_V4,ecg,ibi,SD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V4__ibi__ibi_rmssd_ms,ecg_V4,ecg,ibi,RMSSD of inter-peak intervals [QRS-energy (5-20 Hz^2) signal],ms
+ecg_V4__ibi__n_peaks,ecg_V4,ecg,ibi,number of detected pulse peaks [QRS-energy (5-20 Hz^2) signal],count
+ppg_car660__hr__welch_hr,ppg_car660,ppg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car660__hr__peak1_hr,ppg_car660,ppg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car660__hr__peak1_relpow,ppg_car660,ppg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car660__hr__peak2_hr,ppg_car660,ppg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car660__hr__peak2_relpow,ppg_car660,ppg,hr,power within +-0.1 Hz of peak 2 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car660__hr__peak3_hr,ppg_car660,ppg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car660__hr__peak3_relpow,ppg_car660,ppg,hr,power within +-0.1 Hz of peak 3 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car660__hr__acf_hr,ppg_car660,ppg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [PPG 0.7-3.5 Hz / 0.5-8 Hz]",bpm
+ppg_car660__hr__peakcount_hr,ppg_car660,ppg,hr,60 / median inter-peak interval of the pulse signal [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car660__quality__spec_conc,ppg_car660,ppg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car660__quality__acf_height,ppg_car660,ppg,quality,normalised autocorrelation at the acf_hr lag [PPG 0.7-3.5 Hz / 0.5-8 Hz],unitless
+ppg_car660__quality__ibi_cv,ppg_car660,ppg,quality,coefficient of variation of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car660__quality__skew,ppg_car660,ppg,quality,skewness of the broadband clean signal,unitless
+ppg_car660__quality__kurtosis,ppg_car660,ppg,quality,excess kurtosis of the broadband clean signal,unitless
+ppg_car660__quality__zcr,ppg_car660,ppg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ppg_car660__quality__ac_amp,ppg_car660,ppg,quality,PPG AC amplitude: p95-p5 of 0.5-8 Hz signal,au
+ppg_car660__quality__perfusion_index,ppg_car660,ppg,quality,PPG AC/|DC| on the raw window (DC removed at source: unreliable),ratio
+ppg_car660__stat__rms,ppg_car660,ppg,stat,RMS of clean signal,sensor unit
+ppg_car660__stat__std,ppg_car660,ppg,stat,standard deviation of clean signal,sensor unit
+ppg_car660__stat__iqr,ppg_car660,ppg,stat,interquartile range of clean signal,sensor unit
+ppg_car660__stat__spec_entropy,ppg_car660,ppg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ppg_car660__stat__bp_0.5_1.5hz,ppg_car660,ppg,stat,relative band power 0.5-1.5hz,ratio
+ppg_car660__stat__bp_1.5_3hz,ppg_car660,ppg,stat,relative band power 1.5-3hz,ratio
+ppg_car660__stat__bp_3_8hz,ppg_car660,ppg,stat,relative band power 3-8hz,ratio
+ppg_car660__stat__hjorth_activity,ppg_car660,ppg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ppg_car660__stat__hjorth_mobility,ppg_car660,ppg,stat,Hjorth mobility of clean signal,1/sample
+ppg_car660__stat__hjorth_complexity,ppg_car660,ppg,stat,Hjorth complexity of clean signal,unitless
+ppg_car660__ibi__ibi_mean_ms,ppg_car660,ppg,ibi,mean inter-peak interval (channel's own peaks) [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car660__ibi__ibi_median_ms,ppg_car660,ppg,ibi,median inter-peak interval [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car660__ibi__ibi_std_ms,ppg_car660,ppg,ibi,SD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car660__ibi__ibi_rmssd_ms,ppg_car660,ppg,ibi,RMSSD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car660__ibi__n_peaks,ppg_car660,ppg,ibi,number of detected pulse peaks [PPG 0.7-3.5 Hz / 0.5-8 Hz],count
+ppg_car880__hr__welch_hr,ppg_car880,ppg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car880__hr__peak1_hr,ppg_car880,ppg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car880__hr__peak1_relpow,ppg_car880,ppg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car880__hr__peak2_hr,ppg_car880,ppg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car880__hr__peak2_relpow,ppg_car880,ppg,hr,power within +-0.1 Hz of peak 2 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car880__hr__peak3_hr,ppg_car880,ppg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car880__hr__peak3_relpow,ppg_car880,ppg,hr,power within +-0.1 Hz of peak 3 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car880__hr__acf_hr,ppg_car880,ppg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [PPG 0.7-3.5 Hz / 0.5-8 Hz]",bpm
+ppg_car880__hr__peakcount_hr,ppg_car880,ppg,hr,60 / median inter-peak interval of the pulse signal [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_car880__quality__spec_conc,ppg_car880,ppg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car880__quality__acf_height,ppg_car880,ppg,quality,normalised autocorrelation at the acf_hr lag [PPG 0.7-3.5 Hz / 0.5-8 Hz],unitless
+ppg_car880__quality__ibi_cv,ppg_car880,ppg,quality,coefficient of variation of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_car880__quality__skew,ppg_car880,ppg,quality,skewness of the broadband clean signal,unitless
+ppg_car880__quality__kurtosis,ppg_car880,ppg,quality,excess kurtosis of the broadband clean signal,unitless
+ppg_car880__quality__zcr,ppg_car880,ppg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ppg_car880__quality__ac_amp,ppg_car880,ppg,quality,PPG AC amplitude: p95-p5 of 0.5-8 Hz signal,au
+ppg_car880__quality__perfusion_index,ppg_car880,ppg,quality,PPG AC/|DC| on the raw window (DC removed at source: unreliable),ratio
+ppg_car880__stat__rms,ppg_car880,ppg,stat,RMS of clean signal,sensor unit
+ppg_car880__stat__std,ppg_car880,ppg,stat,standard deviation of clean signal,sensor unit
+ppg_car880__stat__iqr,ppg_car880,ppg,stat,interquartile range of clean signal,sensor unit
+ppg_car880__stat__spec_entropy,ppg_car880,ppg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ppg_car880__stat__bp_0.5_1.5hz,ppg_car880,ppg,stat,relative band power 0.5-1.5hz,ratio
+ppg_car880__stat__bp_1.5_3hz,ppg_car880,ppg,stat,relative band power 1.5-3hz,ratio
+ppg_car880__stat__bp_3_8hz,ppg_car880,ppg,stat,relative band power 3-8hz,ratio
+ppg_car880__stat__hjorth_activity,ppg_car880,ppg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ppg_car880__stat__hjorth_mobility,ppg_car880,ppg,stat,Hjorth mobility of clean signal,1/sample
+ppg_car880__stat__hjorth_complexity,ppg_car880,ppg,stat,Hjorth complexity of clean signal,unitless
+ppg_car880__ibi__ibi_mean_ms,ppg_car880,ppg,ibi,mean inter-peak interval (channel's own peaks) [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car880__ibi__ibi_median_ms,ppg_car880,ppg,ibi,median inter-peak interval [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car880__ibi__ibi_std_ms,ppg_car880,ppg,ibi,SD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car880__ibi__ibi_rmssd_ms,ppg_car880,ppg,ibi,RMSSD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_car880__ibi__n_peaks,ppg_car880,ppg,ibi,number of detected pulse peaks [PPG 0.7-3.5 Hz / 0.5-8 Hz],count
+ppg_bra660__hr__welch_hr,ppg_bra660,ppg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra660__hr__peak1_hr,ppg_bra660,ppg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra660__hr__peak1_relpow,ppg_bra660,ppg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra660__hr__peak2_hr,ppg_bra660,ppg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra660__hr__peak2_relpow,ppg_bra660,ppg,hr,power within +-0.1 Hz of peak 2 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra660__hr__peak3_hr,ppg_bra660,ppg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra660__hr__peak3_relpow,ppg_bra660,ppg,hr,power within +-0.1 Hz of peak 3 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra660__hr__acf_hr,ppg_bra660,ppg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [PPG 0.7-3.5 Hz / 0.5-8 Hz]",bpm
+ppg_bra660__hr__peakcount_hr,ppg_bra660,ppg,hr,60 / median inter-peak interval of the pulse signal [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra660__quality__spec_conc,ppg_bra660,ppg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra660__quality__acf_height,ppg_bra660,ppg,quality,normalised autocorrelation at the acf_hr lag [PPG 0.7-3.5 Hz / 0.5-8 Hz],unitless
+ppg_bra660__quality__ibi_cv,ppg_bra660,ppg,quality,coefficient of variation of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra660__quality__skew,ppg_bra660,ppg,quality,skewness of the broadband clean signal,unitless
+ppg_bra660__quality__kurtosis,ppg_bra660,ppg,quality,excess kurtosis of the broadband clean signal,unitless
+ppg_bra660__quality__zcr,ppg_bra660,ppg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ppg_bra660__quality__ac_amp,ppg_bra660,ppg,quality,PPG AC amplitude: p95-p5 of 0.5-8 Hz signal,au
+ppg_bra660__quality__perfusion_index,ppg_bra660,ppg,quality,PPG AC/|DC| on the raw window (DC removed at source: unreliable),ratio
+ppg_bra660__stat__rms,ppg_bra660,ppg,stat,RMS of clean signal,sensor unit
+ppg_bra660__stat__std,ppg_bra660,ppg,stat,standard deviation of clean signal,sensor unit
+ppg_bra660__stat__iqr,ppg_bra660,ppg,stat,interquartile range of clean signal,sensor unit
+ppg_bra660__stat__spec_entropy,ppg_bra660,ppg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ppg_bra660__stat__bp_0.5_1.5hz,ppg_bra660,ppg,stat,relative band power 0.5-1.5hz,ratio
+ppg_bra660__stat__bp_1.5_3hz,ppg_bra660,ppg,stat,relative band power 1.5-3hz,ratio
+ppg_bra660__stat__bp_3_8hz,ppg_bra660,ppg,stat,relative band power 3-8hz,ratio
+ppg_bra660__stat__hjorth_activity,ppg_bra660,ppg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ppg_bra660__stat__hjorth_mobility,ppg_bra660,ppg,stat,Hjorth mobility of clean signal,1/sample
+ppg_bra660__stat__hjorth_complexity,ppg_bra660,ppg,stat,Hjorth complexity of clean signal,unitless
+ppg_bra660__ibi__ibi_mean_ms,ppg_bra660,ppg,ibi,mean inter-peak interval (channel's own peaks) [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra660__ibi__ibi_median_ms,ppg_bra660,ppg,ibi,median inter-peak interval [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra660__ibi__ibi_std_ms,ppg_bra660,ppg,ibi,SD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra660__ibi__ibi_rmssd_ms,ppg_bra660,ppg,ibi,RMSSD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra660__ibi__n_peaks,ppg_bra660,ppg,ibi,number of detected pulse peaks [PPG 0.7-3.5 Hz / 0.5-8 Hz],count
+ppg_bra880__hr__welch_hr,ppg_bra880,ppg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra880__hr__peak1_hr,ppg_bra880,ppg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra880__hr__peak1_relpow,ppg_bra880,ppg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra880__hr__peak2_hr,ppg_bra880,ppg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra880__hr__peak2_relpow,ppg_bra880,ppg,hr,power within +-0.1 Hz of peak 2 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra880__hr__peak3_hr,ppg_bra880,ppg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra880__hr__peak3_relpow,ppg_bra880,ppg,hr,power within +-0.1 Hz of peak 3 / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra880__hr__acf_hr,ppg_bra880,ppg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [PPG 0.7-3.5 Hz / 0.5-8 Hz]",bpm
+ppg_bra880__hr__peakcount_hr,ppg_bra880,ppg,hr,60 / median inter-peak interval of the pulse signal [PPG 0.7-3.5 Hz / 0.5-8 Hz],bpm
+ppg_bra880__quality__spec_conc,ppg_bra880,ppg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra880__quality__acf_height,ppg_bra880,ppg,quality,normalised autocorrelation at the acf_hr lag [PPG 0.7-3.5 Hz / 0.5-8 Hz],unitless
+ppg_bra880__quality__ibi_cv,ppg_bra880,ppg,quality,coefficient of variation of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ratio
+ppg_bra880__quality__skew,ppg_bra880,ppg,quality,skewness of the broadband clean signal,unitless
+ppg_bra880__quality__kurtosis,ppg_bra880,ppg,quality,excess kurtosis of the broadband clean signal,unitless
+ppg_bra880__quality__zcr,ppg_bra880,ppg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+ppg_bra880__quality__ac_amp,ppg_bra880,ppg,quality,PPG AC amplitude: p95-p5 of 0.5-8 Hz signal,au
+ppg_bra880__quality__perfusion_index,ppg_bra880,ppg,quality,PPG AC/|DC| on the raw window (DC removed at source: unreliable),ratio
+ppg_bra880__stat__rms,ppg_bra880,ppg,stat,RMS of clean signal,sensor unit
+ppg_bra880__stat__std,ppg_bra880,ppg,stat,standard deviation of clean signal,sensor unit
+ppg_bra880__stat__iqr,ppg_bra880,ppg,stat,interquartile range of clean signal,sensor unit
+ppg_bra880__stat__spec_entropy,ppg_bra880,ppg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+ppg_bra880__stat__bp_0.5_1.5hz,ppg_bra880,ppg,stat,relative band power 0.5-1.5hz,ratio
+ppg_bra880__stat__bp_1.5_3hz,ppg_bra880,ppg,stat,relative band power 1.5-3hz,ratio
+ppg_bra880__stat__bp_3_8hz,ppg_bra880,ppg,stat,relative band power 3-8hz,ratio
+ppg_bra880__stat__hjorth_activity,ppg_bra880,ppg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+ppg_bra880__stat__hjorth_mobility,ppg_bra880,ppg,stat,Hjorth mobility of clean signal,1/sample
+ppg_bra880__stat__hjorth_complexity,ppg_bra880,ppg,stat,Hjorth complexity of clean signal,unitless
+ppg_bra880__ibi__ibi_mean_ms,ppg_bra880,ppg,ibi,mean inter-peak interval (channel's own peaks) [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra880__ibi__ibi_median_ms,ppg_bra880,ppg,ibi,median inter-peak interval [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra880__ibi__ibi_std_ms,ppg_bra880,ppg,ibi,SD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra880__ibi__ibi_rmssd_ms,ppg_bra880,ppg,ibi,RMSSD of inter-peak intervals [PPG 0.7-3.5 Hz / 0.5-8 Hz],ms
+ppg_bra880__ibi__n_peaks,ppg_bra880,ppg,ibi,number of detected pulse peaks [PPG 0.7-3.5 Hz / 0.5-8 Hz],count
+acc_z__hr__welch_hr,acc_z,acc,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [SCG 10-40 Hz Hilbert envelope],bpm
+acc_z__hr__peak1_hr,acc_z,acc,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [SCG 10-40 Hz Hilbert envelope],bpm
+acc_z__hr__peak1_relpow,acc_z,acc,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [SCG 10-40 Hz Hilbert envelope],ratio
+acc_z__hr__peak2_hr,acc_z,acc,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [SCG 10-40 Hz Hilbert envelope],bpm
+acc_z__hr__peak2_relpow,acc_z,acc,hr,power within +-0.1 Hz of peak 2 / band power [SCG 10-40 Hz Hilbert envelope],ratio
+acc_z__hr__peak3_hr,acc_z,acc,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [SCG 10-40 Hz Hilbert envelope],bpm
+acc_z__hr__peak3_relpow,acc_z,acc,hr,power within +-0.1 Hz of peak 3 / band power [SCG 10-40 Hz Hilbert envelope],ratio
+acc_z__hr__harmprod_hr,acc_z,acc,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [SCG 10-40 Hz Hilbert envelope]",bpm
+acc_z__hr__acf_hr,acc_z,acc,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [SCG 10-40 Hz Hilbert envelope]",bpm
+acc_z__hr__peakcount_hr,acc_z,acc,hr,60 / median inter-peak interval of the pulse signal [SCG 10-40 Hz Hilbert envelope],bpm
+acc_z__quality__spec_conc,acc_z,acc,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [SCG 10-40 Hz Hilbert envelope],ratio
+acc_z__quality__acf_height,acc_z,acc,quality,normalised autocorrelation at the acf_hr lag [SCG 10-40 Hz Hilbert envelope],unitless
+acc_z__quality__ibi_cv,acc_z,acc,quality,coefficient of variation of inter-peak intervals [SCG 10-40 Hz Hilbert envelope],ratio
+acc_z__quality__skew,acc_z,acc,quality,skewness of the broadband clean signal,unitless
+acc_z__quality__kurtosis,acc_z,acc,quality,excess kurtosis of the broadband clean signal,unitless
+acc_z__quality__zcr,acc_z,acc,quality,zero-crossing rate of the mean-removed clean signal,1/s
+acc_z__stat__rms,acc_z,acc,stat,RMS of clean signal,sensor unit
+acc_z__stat__std,acc_z,acc,stat,standard deviation of clean signal,sensor unit
+acc_z__stat__iqr,acc_z,acc,stat,interquartile range of clean signal,sensor unit
+acc_z__stat__spec_entropy,acc_z,acc,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+acc_z__stat__bp_1_5hz,acc_z,acc,stat,relative band power 1-5hz,ratio
+acc_z__stat__bp_5_15hz,acc_z,acc,stat,relative band power 5-15hz,ratio
+acc_z__stat__bp_15_40hz,acc_z,acc,stat,relative band power 15-40hz,ratio
+acc_z__stat__hjorth_activity,acc_z,acc,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+acc_z__stat__hjorth_mobility,acc_z,acc,stat,Hjorth mobility of clean signal,1/sample
+acc_z__stat__hjorth_complexity,acc_z,acc,stat,Hjorth complexity of clean signal,unitless
+acc_z__ibi__ibi_mean_ms,acc_z,acc,ibi,mean inter-peak interval (channel's own peaks) [SCG 10-40 Hz Hilbert envelope],ms
+acc_z__ibi__ibi_median_ms,acc_z,acc,ibi,median inter-peak interval [SCG 10-40 Hz Hilbert envelope],ms
+acc_z__ibi__ibi_std_ms,acc_z,acc,ibi,SD of inter-peak intervals [SCG 10-40 Hz Hilbert envelope],ms
+acc_z__ibi__ibi_rmssd_ms,acc_z,acc,ibi,RMSSD of inter-peak intervals [SCG 10-40 Hz Hilbert envelope],ms
+acc_z__ibi__n_peaks,acc_z,acc,ibi,number of detected pulse peaks [SCG 10-40 Hz Hilbert envelope],count
+pcg__hr__welch_hr,pcg,pcg,hr,Welch PSD dominant frequency x60 in 0.7-3.5 Hz (HR-band signal) [PCG 25-150 Hz Hilbert envelope],bpm
+pcg__hr__peak1_hr,pcg,pcg,hr,1st-ranked spectral peak (by power) in 0.7-3.5 Hz [PCG 25-150 Hz Hilbert envelope],bpm
+pcg__hr__peak1_relpow,pcg,pcg,hr,power within +-0.1 Hz of peak 1 / 0.7-3.5 Hz band power [PCG 25-150 Hz Hilbert envelope],ratio
+pcg__hr__peak2_hr,pcg,pcg,hr,2nd-ranked spectral peak in 0.7-3.5 Hz [PCG 25-150 Hz Hilbert envelope],bpm
+pcg__hr__peak2_relpow,pcg,pcg,hr,power within +-0.1 Hz of peak 2 / band power [PCG 25-150 Hz Hilbert envelope],ratio
+pcg__hr__peak3_hr,pcg,pcg,hr,3rd-ranked spectral peak in 0.7-3.5 Hz [PCG 25-150 Hz Hilbert envelope],bpm
+pcg__hr__peak3_relpow,pcg,pcg,hr,power within +-0.1 Hz of peak 3 / band power [PCG 25-150 Hz Hilbert envelope],ratio
+pcg__hr__harmprod_hr,pcg,pcg,hr,"v2: harmonic product spectrum argmax of P(f)P(2f)P(3f), f in 0.7-3.5 Hz, broadband PSD [PCG 25-150 Hz Hilbert envelope]",bpm
+pcg__hr__acf_hr,pcg,pcg,hr,"v1: first ACF peak (prominence>=0.05); v2: highest ACF peak with height>=0.3; lag 0.28-1.5 s, HR-band signal [PCG 25-150 Hz Hilbert envelope]",bpm
+pcg__hr__peakcount_hr,pcg,pcg,hr,60 / median inter-peak interval of the pulse signal [PCG 25-150 Hz Hilbert envelope],bpm
+pcg__quality__spec_conc,pcg,pcg,quality,spectral concentration: power within +-0.1 Hz of Welch peak / band power [PCG 25-150 Hz Hilbert envelope],ratio
+pcg__quality__acf_height,pcg,pcg,quality,normalised autocorrelation at the acf_hr lag [PCG 25-150 Hz Hilbert envelope],unitless
+pcg__quality__ibi_cv,pcg,pcg,quality,coefficient of variation of inter-peak intervals [PCG 25-150 Hz Hilbert envelope],ratio
+pcg__quality__skew,pcg,pcg,quality,skewness of the broadband clean signal,unitless
+pcg__quality__kurtosis,pcg,pcg,quality,excess kurtosis of the broadband clean signal,unitless
+pcg__quality__zcr,pcg,pcg,quality,zero-crossing rate of the mean-removed clean signal,1/s
+pcg__stat__rms,pcg,pcg,stat,RMS of clean signal,sensor unit
+pcg__stat__std,pcg,pcg,stat,standard deviation of clean signal,sensor unit
+pcg__stat__iqr,pcg,pcg,stat,interquartile range of clean signal,sensor unit
+pcg__stat__spec_entropy,pcg,pcg,stat,normalised spectral entropy of clean signal in its sensor band,unitless
+pcg__stat__bp_25_50hz,pcg,pcg,stat,relative band power 25-50hz,ratio
+pcg__stat__bp_50_100hz,pcg,pcg,stat,relative band power 50-100hz,ratio
+pcg__stat__bp_100_200hz,pcg,pcg,stat,relative band power 100-200hz,ratio
+pcg__stat__bp_200_400hz,pcg,pcg,stat,relative band power 200-400hz,ratio
+pcg__stat__hjorth_activity,pcg,pcg,stat,Hjorth activity (variance) of clean signal,sensor unit^2
+pcg__stat__hjorth_mobility,pcg,pcg,stat,Hjorth mobility of clean signal,1/sample
+pcg__stat__hjorth_complexity,pcg,pcg,stat,Hjorth complexity of clean signal,unitless
+pcg__ibi__ibi_mean_ms,pcg,pcg,ibi,mean inter-peak interval (channel's own peaks) [PCG 25-150 Hz Hilbert envelope],ms
+pcg__ibi__ibi_median_ms,pcg,pcg,ibi,median inter-peak interval [PCG 25-150 Hz Hilbert envelope],ms
+pcg__ibi__ibi_std_ms,pcg,pcg,ibi,SD of inter-peak intervals [PCG 25-150 Hz Hilbert envelope],ms
+pcg__ibi__ibi_rmssd_ms,pcg,pcg,ibi,RMSSD of inter-peak intervals [PCG 25-150 Hz Hilbert envelope],ms
+pcg__ibi__n_peaks,pcg,pcg,ibi,number of detected pulse peaks [PCG 25-150 Hz Hilbert envelope],count
+ctx__status_A,-,context,ctx,"1 if recorded after running (A), 0 before (B)",binary
+ctx__age,-,context,ctx,age,years
+ctx__sex_M,-,context,ctx,1 if male,binary
+ctx__bmi,-,context,ctx,body-mass index,kg/m^2

@@ -1,0 +1,11 @@
+{
+  "model": "RandomForest",
+  "rec_mae_win10": 0.6839831353669329,
+  "rec_mae_win8": 0.7220276682056288,
+  "rec_rmse_win10": 1.765386876051516,
+  "rec_rmse_win8": 1.7816662235431884,
+  "median_subject_rec_mae_win10": 0.5199464672890773,
+  "median_subject_rec_mae_win8": 0.5601696448937479,
+  "subjects_win8_better": 15,
+  "wilcoxon_p": 0.2781296819448471
+}

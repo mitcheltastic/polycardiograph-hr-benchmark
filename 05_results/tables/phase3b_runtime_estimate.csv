@@ -1,0 +1,5 @@
+level,b1_v3_recheck,b2_gated,b4_trackB_tuned,b3_trackA_nested,b3_trackA_with_ecg,b5_sensitivity_win8,total_h
+default,0.017,0.073,4.422,2.432,0.0,0.782,7.725
+(a) inner GKF3,0.017,0.048,2.229,1.216,0.0,0.394,3.904
+(a)+(b) 15 trials,0.017,0.048,1.133,1.077,0.0,0.2,2.476
+(a)+(b)+(c) outer GKF8 for block 3,0.017,0.048,1.133,0.243,0.0,0.2,1.641

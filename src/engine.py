@@ -31,12 +31,15 @@ from . import splits as sp
 from .experiments import (MODEL_EXCLUDE, PRED_DIR, REGISTRY, Registry, evaluate, folds_of,
                           fusion_from_channels, make_model)
 from .features import feature_path
+from .fusion_v3 import QualityGatedMedian, fusion_v3_extra, qspec_for
 
 log = logging.getLogger(__name__)
 
 FAMILIES = ["hr", "quality", "stat", "ibi"]
-VERSION_SUFFIX = {"p2-v1": "v1", "p2-v2": "v2"}
+VERSION_SUFFIX = {"p2-v1": "v1", "p2-v2": "v2", "p3-v3": "v3"}
 _DATA: dict = {}
+INNER_K = 5                      # inner GroupKFold folds (fallback (a) sets 3)
+GATE_GRID = (list(range(80, 101, 5)), list(range(130, 161, 5)))
 _SPLITS: dict | None = None
 
 
@@ -56,6 +59,8 @@ def run_id(cfg: dict) -> str:
     c = norm_cfg(cfg)
     key = {k: c[k] for k in ["v", "cfg", "channels", "families", "ctx", "method", "scheme"]}
     key["engine"] = "e1"
+    if "inner_k" in c:                         # only set by Phase 3b+ (keeps earlier run_ids stable)
+        key["inner_k"] = c["inner_k"]
     return hashlib.sha1(json.dumps(key, sort_keys=True).encode()).hexdigest()[:12]
 
 
@@ -110,7 +115,10 @@ def design(cfg: dict, D: pd.DataFrame) -> pd.DataFrame:
     fams = FAMILIES if cfg["families"] == "all" else cfg["families"]
     cols = [c for c in D.columns if c.count("__") == 2 and not c.startswith("ctx__")
             and c.split("__")[0] in chs and c.split("__")[1] in fams and not any(e in c for e in MODEL_EXCLUDE)]
-    X = pd.concat([D[cols], fusion_from_channels(D, cfg["channels"])], axis=1)
+    parts = [D[cols], fusion_from_channels(D, cfg["channels"])]
+    if cfg["v"] == "p3-v3":
+        parts.append(fusion_v3_extra(D, cfg["channels"]))
+    X = pd.concat(parts, axis=1)
     if cfg["ctx"]:
         X = pd.concat([X, D[[c for c in D.columns if c.startswith("ctx__")]]], axis=1)
     assert not any(c in X.columns for c in ["y", "median_hr", "label_hr"]), "label leaked into X"
@@ -123,11 +131,18 @@ def _quiet():
     warnings.filterwarnings("ignore", message=".*does not have valid feature names.*")
 
 
-def _fit_predict(name, X, y, tr, te, base=None):
+def with_qfuse(model, qspec):
+    """Prepend the fold-fitted quality-gated median (v3) to a Pipeline."""
+    if qspec:
+        model.steps.insert(0, ("qfuse", QualityGatedMedian(**qspec)))
+    return model
+
+
+def _fit_predict(name, X, y, tr, te, base=None, qspec=None):
     with warnings.catch_warnings():
         _quiet()
         t0 = time.perf_counter()
-        m = make_model(name, n_jobs=1)
+        m = with_qfuse(make_model(name, n_jobs=1), qspec)
         target = y[tr] - base[tr] if base is not None else y[tr]
         m.fit(X[tr], target)
         p = m.predict(X[te])
@@ -136,36 +151,61 @@ def _fit_predict(name, X, y, tr, te, base=None):
         return p, time.perf_counter() - t0
 
 
-def fold_task(key, method, X, y, groups, tr, te, base):
+def fold_task(key, method, X, y, groups, tr, te, base, qspec=None, inner_k=5):
     """One outer fold of one config. Returns (key, te, pred, cpu_s, extra)."""
     if method.startswith("stack:"):
         models = method.split(":", 1)[1].split("+")
         cpu = 0.0
-        inner = GroupKFold(n_splits=5, shuffle=True, random_state=C.RANDOM_SEED)
+        inner = GroupKFold(n_splits=inner_k, shuffle=True, random_state=C.RANDOM_SEED)
         Z = np.full((len(tr), len(models)), np.nan)
         for itr, ite in inner.split(tr, groups=groups[tr]):
             assert not set(groups[tr][itr]) & set(groups[tr][ite])
             for j, mname in enumerate(models):
-                p, c = _fit_predict(mname, X[tr], y[tr], itr, ite)
+                p, c = _fit_predict(mname, X[tr], y[tr], itr, ite, qspec=qspec)
                 Z[ite, j] = p
                 cpu += c
         meta = Ridge(alpha=1.0, positive=True, fit_intercept=True).fit(Z, y[tr])
         P = np.zeros((len(te), len(models)))
         for j, mname in enumerate(models):
-            p, c = _fit_predict(mname, X, y, tr, te)
+            p, c = _fit_predict(mname, X, y, tr, te, qspec=qspec)
             P[:, j] = p
             cpu += c
         return key, te, meta.predict(P), cpu, {"meta_coef": meta.coef_.tolist(), "meta_intercept": float(meta.intercept_)}
+    if method.startswith("gate:"):
+        # gated A|B: use B when A's prediction < t_low or > t_high; thresholds chosen on INNER OOF
+        a, b = method.split(":", 1)[1].split("|")
+        cpu = 0.0
+        inner = GroupKFold(n_splits=inner_k, shuffle=True, random_state=C.RANDOM_SEED)
+        Za, Zb = np.full(len(tr), np.nan), np.full(len(tr), np.nan)
+        for itr, ite in inner.split(tr, groups=groups[tr]):
+            assert not set(groups[tr][itr]) & set(groups[tr][ite])
+            pa, c1 = _fit_predict(a, X[tr], y[tr], itr, ite, qspec=qspec)
+            pb, c2 = _fit_predict(b, X[tr], y[tr], itr, ite, qspec=qspec)
+            Za[ite], Zb[ite] = pa, pb
+            cpu += c1 + c2
+        best = (np.inf, None, None)
+        for tl in GATE_GRID[0]:
+            for th in GATE_GRID[1]:
+                g = np.where((Za < tl) | (Za > th), Zb, Za)
+                mae = float(np.mean(np.abs(g - y[tr])))
+                if mae < best[0]:
+                    best = (mae, tl, th)
+        pa, c1 = _fit_predict(a, X, y, tr, te, qspec=qspec)
+        pb, c2 = _fit_predict(b, X, y, tr, te, qspec=qspec)
+        p = np.where((pa < best[1]) | (pa > best[2]), pb, pa)
+        return key, te, p, cpu + c1 + c2, {"t_low": best[1], "t_high": best[2], "inner_mae": best[0],
+                                           "frac_gated": float(np.mean(p == pb))}
     name = method.split(":", 1)[1] if method.startswith("resid:") else method
-    p, cpu = _fit_predict(name, X, y, tr, te, base if method.startswith("resid:") else None)
+    p, cpu = _fit_predict(name, X, y, tr, te, base if method.startswith("resid:") else None, qspec=qspec)
     return key, te, p, cpu, {}
 
 
 # ============================================================================ runner
 class Engine:
-    def __init__(self, n_jobs: int = C.N_JOBS, phase: str = "3a"):
+    def __init__(self, n_jobs: int = C.N_JOBS, phase: str = "3a", inner_k: int = 5):
         self.n_jobs = n_jobs
         self.phase = phase
+        self.inner_k = inner_k
         self.reg = Registry(REGISTRY)
 
     def done(self, cfg) -> bool:
@@ -188,7 +228,7 @@ class Engine:
                "track": track_of(cfg["channels"]), "families": "all" if cfg["families"] == "all" else "+".join(cfg["families"]),
                "ctx": cfg["ctx"], "method": cfg["method"], "scheme": cfg["scheme"], "n_features": n_feat,
                "cpu_s": cpu, "time_s": cpu / max(self.n_jobs, 1), "finished": pd.Timestamp.now().isoformat(timespec="seconds"),
-               "extra": json.dumps(extra) if extra else "", **evaluate(D, pred)}
+               "extra": json.dumps(extra) if extra else "", "inner_k": cfg.get("inner_k"), **evaluate(D, pred)}
         self.reg.add(row)
         return row
 
@@ -221,13 +261,14 @@ class Engine:
                 groups = D["subject"].to_numpy()
                 base = fusion_from_channels(D, c["channels"])["fus__all__median"].to_numpy() \
                     if c["method"].startswith("resid:") else None
+                qspec = qspec_for(X, c["channels"]) if c["v"] == "p3-v3" else None
                 ks = np.unique(fold)
                 state[rid] = {"cfg": c, "D": D, "fold": fold, "pred": np.full(len(D), np.nan), "left": len(ks),
                               "cpu": 0.0, "n_feat": X.shape[1], "extra": defaultdict(list)}
                 for k in ks:
                     tr, te = np.where(fold != k)[0], np.where(fold == k)[0]
                     assert not set(groups[tr]) & set(groups[te]), "subject overlap"
-                    yield delayed(fold_task)(rid, c["method"], Xa, y, groups, tr, te, base)
+                    yield delayed(fold_task)(rid, c["method"], Xa, y, groups, tr, te, base, qspec, c.get("inner_k", self.inner_k))
 
         n_done = 0
         par = Parallel(n_jobs=self.n_jobs, return_as="generator_unordered", pre_dispatch="3*n_jobs")
